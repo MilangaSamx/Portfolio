@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: milangasam-portfolio
+    buildCommand: ""
+    staticPublishPath: .
