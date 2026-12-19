@@ -345,7 +345,7 @@
             <div class="p-6">
               <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.1em] text-muted mb-2">
                 <span id="previewMeta">Identity &amp; System &middot; 12 plates</span>
-                <span id="previewIndex" class="text-terracotta">01 / 06</span>
+                <span id="previewIndex" class="text-terracotta">01 / 07</span>
               </div>
               <h3 id="previewTitle" class="font-sans font-semibold text-2xl tracking-tight text-ink">Festival Couples</h3>
               <p id="previewDeliverables" class="mt-2 font-mono text-[11px] text-muted leading-relaxed">
@@ -439,7 +439,7 @@
       <!-- Drawer Header -->
       <div class="sticky top-0 z-20 bg-paper/95 backdrop-blur-md border-b border-stone px-6 sm:px-8 h-16 flex items-center justify-between">
         <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-muted flex items-center gap-3">
-          <span id="drawerIndex" class="text-terracotta">01 / 06</span>
+          <span id="drawerIndex" class="text-terracotta">01 / 07</span>
           <span>&middot;</span>
           <span id="drawerCategory">Identity &amp; System</span>
         </div>
@@ -587,6 +587,22 @@
         deliverables: ['Monogram', 'Grid Specs', 'Signage'],
         brief: 'A sharp, confident identity for a digital consulting firm.',
         plates: [platePath('weber', 'weber-02'), platePath('weber', 'weber-03')]
+      },
+      {
+        num: '07',
+        title: 'Saving Grace',
+        category: 'Brand Identity',
+        deliverables: ['Logo System', 'Brand Guidelines', 'Typography', 'Colour Palette'],
+        brief: 'A church identity built around a chapel-window monogram, in deep green, warm ivory and antique gold.',
+        plates: [
+          platePath('saving-grace', 'saving-grace-mockup'),
+          platePath('saving-grace', 'saving-grace-lockup-dark'),
+          platePath('saving-grace', 'saving-grace-lockup-light'),
+          platePath('saving-grace', 'saving-grace-options-01'),
+          platePath('saving-grace', 'saving-grace-options-02'),
+          ...Array.from({ length: 13 }, (_, i) => platePath('saving-grace', `saving-grace-guideline-${String(i + 1).padStart(2, '0')}`))
+        ],
+        pdf: 'assets/projects/saving-grace/saving-grace-brand-guidelines.pdf'
       }
     ];
 
