@@ -1,697 +1,905 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MilangaSam — Brand &amp; Logo Monograph</title>
-<meta name="description" content="Brand identities, marks, and editorial systems by MilangaSam, an independent brand and logo designer.">
-<meta name="theme-color" content="#F4F2EE">
-<link rel="canonical" href="https://portfoliox-ycgi.onrender.com/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://portfoliox-ycgi.onrender.com/">
-<meta property="og:title" content="MilangaSam — Brand &amp; Logo Monograph">
-<meta property="og:description" content="Fewer shapes, stronger ideas. Selected brand identities and marks.">
-<meta property="og:image" content="https://portfoliox-ycgi.onrender.com/assets/projects/festival-couples/festival-couples-03.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F4F2EE'/%3E%3Crect x='18' y='18' width='64' height='64' fill='none' stroke='%23111110' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23C84B31'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --paper: #F4F2EE;
-    --paper-2: #ECE8E1;
-    --ink: #111110;
-    --muted: #5C5953;
-    --line: #D9D5CE;
-    --accent: #C84B31;
-    --max: 1320px;
-  }
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MilangaSam® — Brand &amp; Logo Design Monograph</title>
+  <meta name="description" content="MilangaSam is an independent brand and logo designer based in Kandy, Sri Lanka, building minimalist visual identities designed to outlast trends." />
+  <meta name="theme-color" content="#F4F2EE" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F4F2EE'/%3E%3Crect x='18' y='18' width='64' height='64' fill='none' stroke='%23111110' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23C84B31'/%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://portfoliox-ycgi.onrender.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portfoliox-ycgi.onrender.com/" />
+  <meta property="og:title" content="MilangaSam® — Brand &amp; Logo Design Monograph" />
+  <meta property="og:description" content="Identity built to outlast trends. Selected brand identities, marks and editorial systems." />
+  <meta property="og:image" content="https://portfoliox-ycgi.onrender.com/assets/projects/festival-couples/festival-couples-03.webp" />
 
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; background: var(--paper); color: var(--ink); }
-  body {
-    margin: 0;
-    font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
-    background: var(--paper);
-    color: var(--ink);
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  img { display: block; max-width: 100%; height: auto; }
-  a { color: inherit; text-decoration: none; }
-  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  <!-- Typography: Instrument Serif, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  .mono {
-    font-family: "JetBrains Mono", ui-monospace, monospace;
-    font-size: 0.75rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    font-variant-numeric: tabular-nums;
-  }
-  .serif-it { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; }
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F4F2EE',
+            paperDark: '#EAE6DF',
+            ink: '#111110',
+            stone: '#D9D5CE',
+            muted: '#6B6760',
+            terracotta: '#C84B31'
+          },
+          fontFamily: {
+            sans: ['"Space Grotesk"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
 
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px); }
-  .sr-only {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
-  }
+  <style>
+    :root {
+      color-scheme: light;
+    }
 
-  /* Top index bar */
-  .topbar {
-    position: sticky; top: 0; z-index: 30;
-    background: rgba(244, 242, 238, 0.92);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  .topbar-inner {
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    min-height: 56px;
-  }
-  .brand { font-weight: 700; letter-spacing: -0.02em; font-size: 1rem; white-space: nowrap; }
-  .brand span { color: var(--accent); }
-  .nav { display: flex; gap: 22px; }
-  .nav a { color: var(--muted); transition: color 0.15s ease; padding: 12px 0; }
-  .nav a:hover { color: var(--ink); }
-  .clock { color: var(--muted); white-space: nowrap; }
+    body {
+      background-color: #F4F2EE;
+      color: #111110;
+      font-family: 'Space Grotesk', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  /* Hero */
-  .hero { padding: clamp(44px, 8vw, 96px) 0 clamp(40px, 6vw, 72px); border-bottom: 1px solid var(--line); }
-  .hero-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); margin-bottom: 24px; }
-  .hero-meta .accent { color: var(--accent); }
-  .hero h1 {
-    margin: 0;
-    font-size: clamp(2.8rem, 7.6vw, 6.6rem);
-    line-height: 0.96;
-    letter-spacing: -0.035em;
-    font-weight: 600;
-    max-width: 15ch;
-  }
-  .hero-bottom {
-    margin-top: clamp(28px, 5vw, 52px);
-    display: grid; grid-template-columns: 1.4fr auto; gap: 24px; align-items: end;
-  }
-  .hero-copy { margin: 0; max-width: 52ch; color: var(--muted); font-size: 1.05rem; }
-  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    min-height: 48px; padding: 12px 18px;
-    border: 1px solid var(--ink); font-size: 0.95rem; font-weight: 500;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-  }
-  .btn.primary { background: var(--ink); color: var(--paper); }
-  .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
-  .btn.ghost:hover { background: var(--paper-2); }
+    /* Subtle architectural paper grain */
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0.032;
+      background-image: radial-gradient(#111110 0.65px, transparent 0.65px);
+      background-size: 16px 16px;
+    }
 
-  .hero-spec {
-    margin-top: clamp(32px, 5vw, 56px);
-    display: grid; grid-template-columns: repeat(3, 1fr);
-    border-top: 1px solid var(--line);
-  }
-  .hero-spec div { padding: 16px 20px 0 0; }
-  .hero-spec div + div { padding-left: 20px; border-left: 1px solid var(--line); }
-  .hero-spec dt { color: var(--muted); margin-bottom: 6px; }
-  .hero-spec dd { margin: 0; font-size: 0.95rem; }
+    /* Scroll progress rule */
+    #progressRule {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background-color: #C84B31;
+      z-index: 60;
+      transition: width 80ms linear;
+    }
 
-  /* Sections */
-  section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--line); }
-  .sec-head {
-    display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
-    margin-bottom: 32px; flex-wrap: wrap;
-  }
-  .sec-head h2 { margin: 0; font-size: clamp(1.6rem, 3.2vw, 2.5rem); letter-spacing: -0.025em; font-weight: 600; }
-  .sec-num { color: var(--accent); margin-bottom: 12px; }
+    /* Active ledger row */
+    .ledger-row {
+      transition: background-color 220ms ease, padding-left 220ms ease;
+    }
+    .ledger-row:hover,
+    .ledger-row.is-active {
+      background-color: #EAE6DF;
+    }
+    .ledger-row.is-active .row-arrow {
+      transform: translate(3px, -3px);
+      color: #C84B31;
+    }
 
-  /* Story */
-  .story-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(24px, 5vw, 72px); align-items: start; }
-  .story-lead {
-    font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400;
-    font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.08; letter-spacing: -0.01em; margin: 0;
-  }
-  .chapters { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; }
-  .chapter h3 { margin: 0 0 6px; font-size: 0.95rem; font-weight: 600; letter-spacing: -0.01em; }
-  .chapter p { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
-  .chapter em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; color: var(--ink); }
+    /* Preview frame crossfade */
+    .preview-fade {
+      animation: fadeInUp 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0.15; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
 
-  /* Work split ledger */
-  .work-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: start; }
-  .ledger { border-top: 1px solid var(--line); }
-  .row {
-    width: 100%; text-align: left;
-    display: grid; grid-template-columns: 48px 1fr auto 24px; gap: 16px; align-items: center;
-    min-height: 44px; padding: 20px 8px; border-bottom: 1px solid var(--line);
-    transition: background 0.15s ease, padding-left 0.15s ease;
-  }
-  .row:hover, .row[aria-selected="true"] { background: var(--paper-2); padding-left: 16px; }
-  .row-num { color: var(--muted); }
-  .row-title { display: block; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
-  .row-scope { display: block; color: var(--muted); font-size: 0.9rem; }
-  .row-count { color: var(--muted); }
-  .row-arrow { color: var(--accent); font-size: 1.1rem; transition: transform 0.2s ease; }
-  .row:hover .row-arrow { transform: translate(3px, -3px); }
+    /* Logo specimen cell hover inversion.
+       Source logo files are white-on-transparent, so they render as ink on
+       paper by default and return to their original colour on the ink tile. */
+    .specimen-cell {
+      transition: background-color 240ms cubic-bezier(0.22, 1, 0.36, 1), color 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .specimen-cell img {
+      filter: invert(1) grayscale(1);
+      transition: filter 240ms ease;
+    }
+    .specimen-cell:hover {
+      background-color: #111110;
+      color: #F4F2EE;
+    }
+    .specimen-cell:hover img {
+      filter: none;
+    }
+    .specimen-cell:hover .specimen-meta {
+      color: #A8A39B;
+    }
+    .specimen-cell[data-hidden="true"] {
+      display: none;
+    }
 
-  .preview {
-    position: sticky; top: 76px;
-    border: 1px solid var(--line); background: var(--paper-2); padding: 14px;
-  }
-  .preview-frame { aspect-ratio: 4 / 3; overflow: hidden; background: #dedad2; }
-  .preview-frame img { width: 100%; height: 100%; object-fit: cover; }
-  .preview-cap { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; color: var(--muted); }
+    /* Slide-over Case Study Drawer */
+    #caseDrawer {
+      transition: opacity 280ms ease;
+    }
+    #caseDrawer[hidden] {
+      display: none !important;
+    }
+    #drawerPanel {
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #caseDrawer.is-open #drawerPanel {
+      transform: translateX(0);
+    }
 
-  /* Logos */
-  .filters { display: flex; gap: 8px; flex-wrap: wrap; }
-  .chip {
-    min-height: 44px; padding: 10px 16px; border: 1px solid var(--line); color: var(--muted);
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-  }
-  .chip:hover { border-color: var(--ink); color: var(--ink); }
-  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .logo-grid {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-    border-top: 1px solid var(--line); border-left: 1px solid var(--line);
-  }
-  .logo-cell {
-    margin: 0; aspect-ratio: 1 / 1; padding: 24px;
-    border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
-    display: flex; flex-direction: column; justify-content: space-between; align-items: center; gap: 16px;
-    background: var(--paper); color: var(--ink);
-    transition: background 0.18s ease, color 0.18s ease;
-  }
-  .logo-cell[hidden] { display: none; }
-  .logo-cell img {
-    max-height: 68px; max-width: 100%; width: auto; object-fit: contain; margin: auto;
-    /* source logos are white-on-transparent: invert + desaturate to read as ink on paper */
-    filter: invert(1) grayscale(1);
-    transition: filter 0.18s ease;
-  }
-  .logo-cell figcaption { color: var(--muted); font-family: "JetBrains Mono", monospace; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.18s ease; }
-  .logo-cell:hover { background: var(--ink); color: var(--paper); }
-  .logo-cell:hover img { filter: none; }
-  .logo-cell:hover figcaption { color: #A8A39B; }
+    /* Subtle reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
-  /* Contact */
-  .contact-box { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; }
-  .contact-box h2 { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.02; letter-spacing: -0.03em; font-weight: 600; }
-  .toast {
-    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-    background: var(--ink); color: var(--paper); padding: 12px 18px; z-index: 80;
-  }
-  .toast[hidden] { display: none; }
-  footer {
-    padding: 24px 0; display: flex; justify-content: space-between; flex-wrap: wrap;
-    gap: 12px; color: var(--muted); border-top: 1px solid var(--line);
-  }
-
-  /* Drawer */
-  .scrim {
-    position: fixed; inset: 0; background: rgba(17, 17, 16, 0.45);
-    z-index: 50; display: flex; justify-content: flex-end;
-    opacity: 0; transition: opacity 0.28s ease;
-  }
-  .scrim[hidden] { display: none; }
-  .scrim.is-open { opacity: 1; }
-  .drawer {
-    width: min(680px, 100vw); height: 100%; overflow-y: auto;
-    background: var(--paper); border-left: 1px solid var(--line);
-    padding: 28px; display: flex; flex-direction: column; gap: 20px;
-    transform: translateX(100%); transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  .scrim.is-open .drawer { transform: translateX(0); }
-  .drawer-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
-  .drawer-top h3 { margin: 2px 0 0; font-size: 1.5rem; letter-spacing: -0.02em; }
-  .drawer-meta { color: var(--accent); }
-  .drawer-summary { margin: 0; color: var(--muted); }
-  .drawer-stage { aspect-ratio: 16 / 10; background: var(--paper-2); border: 1px solid var(--line); overflow: hidden; }
-  .drawer-stage img { width: 100%; height: 100%; object-fit: cover; }
-  .drawer-controls { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-  .drawer-controls .btn { min-height: 44px; }
-  .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
-  .thumbs button { aspect-ratio: 4 / 3; border: 1px solid var(--line); overflow: hidden; opacity: 0.65; padding: 0; transition: opacity 0.15s ease, border-color 0.15s ease; }
-  .thumbs button:hover { opacity: 1; }
-  .thumbs button[aria-current="true"] { border-color: var(--accent); opacity: 1; }
-  .thumbs img { width: 100%; height: 100%; object-fit: cover; }
-  .deliverables { display: flex; flex-wrap: wrap; gap: 8px; }
-  .deliverables span { border: 1px solid var(--line); padding: 6px 12px; color: var(--muted); }
-  .drawer-foot { border-top: 1px solid var(--line); padding-top: 14px; display: flex; justify-content: space-between; gap: 12px; }
-  .drawer-foot button { padding: 10px 0; min-height: 44px; color: var(--muted); transition: color 0.15s ease; }
-  .drawer-foot button:hover { color: var(--accent); }
-
-  @media (max-width: 900px) {
-    .hero-bottom, .story-grid, .work-grid { grid-template-columns: 1fr; }
-    .chapters { grid-template-columns: 1fr; }
-    .preview { position: static; display: none; }
-    .clock { display: none; }
-    .hero-spec { grid-template-columns: 1fr; }
-    .hero-spec div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px; }
-  }
-  @media (max-width: 560px) {
-    .nav { gap: 14px; }
-    .nav a { font-size: 0.68rem; }
-    .row { grid-template-columns: 32px 1fr 20px; }
-    .row-count { display: none; }
-    .drawer { padding: 20px; }
-  }
-  @media (max-width: 400px) {
-    .wrap { padding: 0 14px; }
-    .topbar-inner { gap: 10px; }
-    .brand { font-size: 0.88rem; }
-    .nav { gap: 9px; }
-    .nav a { font-size: 0.6rem; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { transition: none !important; animation: none !important; }
-  }
-</style>
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      #drawerPanel, .specimen-cell, .ledger-row { transition: none; }
+      .preview-fade { animation: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
 </head>
-<body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a href="#top" class="brand" aria-label="MilangaSam, back to top">Milanga<span>Sam</span><span style="color: var(--muted); font-size: 0.6em; vertical-align: super;">®</span></a>
-      <nav class="nav mono" aria-label="Primary">
-        <a href="#story">Story</a>
-        <a href="#work">Work</a>
-        <a href="#logos">Logos</a>
-        <a href="#contact">Contact</a>
+<body class="selection:bg-terracotta selection:text-paper">
+  <div id="progressRule" aria-hidden="true"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- 1. Top Index Bar (sticky, minimal) -->
+  <header class="sticky top-0 z-50 bg-paper/92 backdrop-blur-md border-b border-stone">
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-8 h-14 flex items-center justify-between gap-4">
+      <!-- Left: Brand Wordmark -->
+      <a href="#index" class="font-sans font-bold text-sm sm:text-[15px] tracking-[-0.02em] text-ink flex items-center gap-1.5 shrink-0">
+        MILANGASAM<span class="text-terracotta text-[11px] font-mono font-normal align-top">®</span>
+      </a>
+
+      <!-- Center: Live Kandy (LK) Time + Availability -->
+      <div class="hidden md:flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+        <span class="inline-flex items-center gap-1.5 text-ink">
+          <span class="w-1.5 h-1.5 rounded-full bg-terracotta animate-pulse"></span>
+          Available Q1 2027
+        </span>
+        <span class="text-stone">/</span>
+        <span>Kandy, LK &nbsp;<span id="colomboClock" class="text-ink tabular-nums">--:--:--</span></span>
+      </div>
+
+      <!-- Right: 4 Concise Nav Links -->
+      <nav class="hidden sm:flex items-center gap-6 font-mono text-[11px] uppercase tracking-[0.1em]" aria-label="Primary">
+        <a href="#index" class="text-ink hover:text-terracotta transition">Index</a>
+        <a href="#work" class="text-muted hover:text-ink transition">Work</a>
+        <a href="#archive" class="text-muted hover:text-ink transition">Archive</a>
+        <a href="#inquire" class="text-muted hover:text-ink transition">Inquire</a>
       </nav>
-      <div class="clock mono" id="colomboClock" aria-live="off">CMB --:--:--</div>
+
+      <!-- Mobile menu toggle -->
+      <button id="mobileMenuBtn" type="button" class="sm:hidden font-mono text-[11px] uppercase tracking-[0.1em] text-ink border border-stone px-3 py-1.5 rounded-sm" aria-expanded="false" aria-label="Toggle menu">
+        Menu
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileNav" class="sm:hidden hidden border-t border-stone bg-paper px-5 py-3">
+      <div class="flex flex-col divide-y divide-stone font-mono text-xs uppercase tracking-[0.1em]">
+        <a href="#index" class="py-3 text-ink">01 &nbsp;Index</a>
+        <a href="#work" class="py-3 text-ink">02 &nbsp;Work</a>
+        <a href="#archive" class="py-3 text-ink">03 &nbsp;Archive</a>
+        <a href="#inquire" class="py-3 text-terracotta">04 &nbsp;Inquire</a>
+      </div>
+      <p class="mt-3 pt-2 border-t border-stone font-mono text-[10px] uppercase tracking-[0.08em] text-muted">
+        Kandy, LK &nbsp;<span id="colomboClockMobile" class="text-ink tabular-nums">--:--:--</span>
+      </p>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="wrap">
-        <div class="hero-meta mono">
-          <span><span class="accent">Fig. 00</span> &nbsp;·&nbsp; Brand &amp; Logo Monograph</span>
-          <span>Selected Identities · 01–06</span>
-        </div>
-        <h1 id="heroTitle">Fewer shapes, <span class="serif-it">stronger</span> ideas.</h1>
-        <div class="hero-bottom">
-          <p class="hero-copy">
-            Independent brand and logo designer building minimalist visual identities: marks, wordmarks and packaging systems designed to stay calm on paper and unmistakable at thumbnail scale.
+  <main id="index">
+    <!-- 2. Asymmetrical Editorial Hero (12-Column Swiss Grid) -->
+    <section class="max-w-[1440px] mx-auto px-5 sm:px-8 pt-10 sm:pt-16 pb-16 sm:pb-24 border-b border-stone">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-0 items-end">
+        <!-- Left 8 Columns: Oversized Tight-Tracked Headline -->
+        <div class="lg:col-span-8 lg:pr-12">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted mb-6 flex items-center gap-3">
+            <span class="text-terracotta">FIG. 00</span>
+            <span class="w-8 h-px bg-stone"></span>
+            <span>Monograph &amp; Selected Identities</span>
           </p>
-          <div class="actions">
-            <a class="btn primary" href="#work">Explore index <span aria-hidden="true">→</span></a>
-            <a class="btn ghost" href="https://wa.me/qr/SUT2DKSWBGWLG1" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
-          </div>
+
+          <h1 class="font-sans font-semibold text-[clamp(3rem,7.8vw,6.8rem)] leading-[0.94] tracking-[-0.04em] text-ink">
+            Identity built<br />
+            to <span class="font-serif italic font-normal text-terracotta tracking-[-0.01em]">outlast</span><br />
+            trends.
+          </h1>
         </div>
 
-        <dl class="hero-spec mono" aria-label="Practice details">
-          <div>
-            <dt>Discipline</dt>
-            <dd>Brand Identity / Logo Systems / Guidelines</dd>
+        <!-- Right 4 Columns: Ruled Spec Block & Actions -->
+        <aside class="lg:col-span-4 lg:border-l lg:border-stone lg:pl-10">
+          <div class="border-t border-stone divide-y divide-stone font-mono text-xs">
+            <div class="py-3.5 grid grid-cols-12 gap-2">
+              <span class="col-span-4 text-[10px] uppercase tracking-[0.1em] text-muted">Discipline</span>
+              <span class="col-span-8 text-ink font-sans text-sm leading-snug">Brand Identity / Logo Systems / Guidelines</span>
+            </div>
+            <div class="py-3.5 grid grid-cols-12 gap-2">
+              <span class="col-span-4 text-[10px] uppercase tracking-[0.1em] text-muted">Base</span>
+              <span class="col-span-8 text-ink font-sans text-sm leading-snug">Kandy, LK — Working Worldwide</span>
+            </div>
+            <div class="py-3.5 grid grid-cols-12 gap-2">
+              <span class="col-span-4 text-[10px] uppercase tracking-[0.1em] text-muted">Experience</span>
+              <span class="col-span-8 text-ink font-sans text-sm leading-snug">11+ Years Independent Practice</span>
+            </div>
           </div>
-          <div>
-            <dt>Base</dt>
-            <dd>Kandy, LK — Working Worldwide</dd>
+
+          <div class="mt-7 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
+            <a href="#inquire" class="inline-flex items-center justify-center gap-2 bg-ink hover:bg-terracotta text-paper text-sm font-medium px-6 py-3.5 rounded-sm transition-colors duration-200 whitespace-nowrap">
+              Start a project <span aria-hidden="true">→</span>
+            </a>
+            <a href="#work" class="inline-flex items-center justify-center gap-2 border border-ink hover:bg-paperDark text-ink text-sm font-medium px-6 py-3.5 rounded-sm transition-colors duration-200 whitespace-nowrap">
+              View Selected Work
+            </a>
           </div>
-          <div>
-            <dt>Experience</dt>
-            <dd>11+ Years Independent Practice</dd>
-          </div>
-        </dl>
+        </aside>
       </div>
     </section>
 
-    <section id="story" aria-labelledby="storyTitle">
-      <div class="wrap">
-        <div class="sec-num mono">01 / Story</div>
-        <div class="story-grid">
-          <div>
-            <h2 id="storyTitle" class="story-lead">The boy who drew the house first.</h2>
-          </div>
-          <div class="chapters">
-            <div class="chapter">
-              <h3>A hill with no neighbours</h3>
-              <p>Milanga grew up on a quiet hill where the nearest house was a field away. There was no one to copy, so he learned to <em>look</em>: at how a banyan leaf holds the light, at how a single bird could make a whole sky feel arranged.</p>
+    <!-- 3. Editorial Story Band ("The Practice") -->
+    <section class="max-w-[1440px] mx-auto px-5 sm:px-8 py-16 sm:py-24 border-b border-stone">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start reveal">
+        <!-- Left: Large Pull Quote -->
+        <div class="lg:col-span-6">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted mb-5">01 &nbsp;/ &nbsp;The Practice</p>
+          <blockquote class="font-serif italic text-[clamp(2.4rem,4.6vw,4.1rem)] leading-[1.06] tracking-[-0.015em] text-ink max-w-xl">
+            “The boy who drew the house first.”
+          </blockquote>
+        </div>
+
+        <!-- Right: Philosophy Narrative -->
+        <div class="lg:col-span-6 lg:pl-8 lg:border-l lg:border-stone">
+          <p class="text-base sm:text-lg leading-[1.7] text-ink/90 max-w-xl">
+            Before grids or brand strategy, there was a simple habit: given a blank sheet, draw only the house — four lines, a roof, a single window — and leave everything else out.
+          </p>
+          <p class="mt-4 text-sm sm:text-[15px] leading-[1.75] text-muted max-w-xl">
+            Most brands are loud because they are unsure what they want to say. The practice is built on subtraction: stripping a mark down to its essential geometry so it reads effortlessly at sixteen pixels and commands a room on stone, paper, or glass.
+          </p>
+
+          <!-- Full narrative, kept readable -->
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-1.5">A hill with no neighbours</h3>
+              <p class="text-[13px] leading-[1.65] text-muted">Milanga grew up on a quiet hill where the nearest house was a field away. There was no one to copy, so he learned to look: at how a banyan leaf holds the light, at how a single bird could make a whole sky feel arranged.</p>
             </div>
-            <div class="chapter">
-              <h3>The notebook</h3>
-              <p>He had no screen and no teacher. He had a school notebook and a pencil stub. He drew the same leaf a hundred times, each time with fewer lines, until one line was enough. Nobody told him that was called minimalism. He only knew it felt like <em>honesty</em>.</p>
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-1.5">The notebook</h3>
+              <p class="text-[13px] leading-[1.65] text-muted">He had no screen and no teacher. He had a school notebook and a pencil stub. He drew the same leaf a hundred times, each time with fewer lines, until one line was enough. Nobody told him that was called minimalism. He only knew it felt like honesty.</p>
             </div>
-            <div class="chapter">
-              <h3>The first house</h3>
-              <p>On the last page he drew a small house with big windows, low and calm, facing the mountains. Beside it, a car with a clean, quiet shape. He did not draw them as wishes. He drew them as <em>plans</em>, and tucked the page back into the notebook.</p>
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-1.5">The first house</h3>
+              <p class="text-[13px] leading-[1.65] text-muted">On the last page he drew a small house with big windows, low and calm, facing the mountains. Beside it, a car with a clean, quiet shape. He did not draw them as wishes. He drew them as plans, and tucked the page back into the notebook.</p>
             </div>
-            <div class="chapter">
-              <h3>Learning the language</h3>
-              <p>Years later, a borrowed computer gave him new tools, and the same habit: remove everything that is not needed. Friends asked for logos, then shops asked for names, then whole brands asked to be shaped. Every mark he made came from the same place, <em>a leaf, a line, a breath of space</em>.</p>
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-1.5">Learning the language</h3>
+              <p class="text-[13px] leading-[1.65] text-muted">Years later, a borrowed computer gave him new tools, and the same habit: remove everything that is not needed. Friends asked for logos, then shops asked for names, then whole brands asked to be shaped. Every mark came from the same place: a leaf, a line, a breath of space.</p>
             </div>
-            <div class="chapter">
-              <h3>The house, the road</h3>
-              <p>The work grew louder than the boy ever was. And one season, the house from the last page of that notebook was real: wide glass, quiet rooms, a garden he planted himself. The car was parked outside. Neither had come from luck. Both had come from <em>a hundred small, patient lines</em>.</p>
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-1.5">The house, the road</h3>
+              <p class="text-[13px] leading-[1.65] text-muted">The work grew louder than the boy ever was. And one season, the house from the last page of that notebook was real: wide glass, quiet rooms, a garden he planted himself. Neither had come from luck. Both had come from a hundred small, patient lines.</p>
             </div>
-            <div class="chapter">
-              <h3>Still the same boy</h3>
-              <p>He still draws at dawn, still wipes the page nearly clean before he calls a design finished. He believes the best brand is like the best view from that hill: nothing extra, nothing missing, and <em>full of love for the place it comes from</em>.</p>
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-1.5">Still the same boy</h3>
+              <p class="text-[13px] leading-[1.65] text-muted">He still draws at dawn, still wipes the page nearly clean before he calls a design finished. He believes the best brand is like the best view from that hill: nothing extra, nothing missing, and full of love for the place it comes from.</p>
             </div>
           </div>
         </div>
       </div>
-    </section>
 
-    <section id="work" aria-labelledby="workTitle">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num mono">02 / Selected Work</div>
-            <h2 id="workTitle">Case Study <span class="serif-it" style="color: var(--muted);">Ledger</span></h2>
+      <!-- Numbered 3-Step Process Strip -->
+      <div class="mt-16 pt-10 border-t border-stone grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+        <div class="md:pr-6 md:border-r md:border-stone">
+          <div class="flex items-baseline justify-between mb-3">
+            <span class="font-mono text-xs text-terracotta">01</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Week 01</span>
           </div>
-          <span class="mono" style="color: var(--muted);">Hover to preview · Click to open brief</span>
+          <h3 class="font-sans font-semibold text-lg tracking-tight text-ink">Audit &amp; Essence</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed">
+            Sharpening positioning, competitive landscape, and the single visual truth the identity needs to hold.
+          </p>
         </div>
-        <div class="work-grid">
-          <div class="ledger" id="projectLedger" role="list" aria-label="Brand case studies">
-            <button type="button" class="row" data-project="0" role="listitem" aria-selected="true" aria-haspopup="dialog">
-              <span class="mono row-num">01</span>
-              <span><span class="row-title">Festival Couples</span><span class="row-scope">Identity &amp; System</span></span>
-              <span class="mono row-count">12 plates</span>
-              <span class="row-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="row" data-project="1" role="listitem" aria-selected="false" aria-haspopup="dialog">
-              <span class="mono row-num">02</span>
-              <span><span class="row-title">Black Fennel</span><span class="row-scope">Brand &amp; Packaging</span></span>
-              <span class="mono row-count">10 plates</span>
-              <span class="row-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="row" data-project="2" role="listitem" aria-selected="false" aria-haspopup="dialog">
-              <span class="mono row-num">03</span>
-              <span><span class="row-title">Shift</span><span class="row-scope">Visual Identity</span></span>
-              <span class="mono row-count">12 plates</span>
-              <span class="row-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="row" data-project="3" role="listitem" aria-selected="false" aria-haspopup="dialog">
-              <span class="mono row-num">04</span>
-              <span><span class="row-title">Vikilis</span><span class="row-scope">Identity &amp; Collateral</span></span>
-              <span class="mono row-count">11 plates</span>
-              <span class="row-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="row" data-project="4" role="listitem" aria-selected="false" aria-haspopup="dialog">
-              <span class="mono row-num">05</span>
-              <span><span class="row-title">Agua Luna</span><span class="row-scope">Mark &amp; Direction</span></span>
-              <span class="mono row-count">02 plates</span>
-              <span class="row-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="row" data-project="5" role="listitem" aria-selected="false" aria-haspopup="dialog">
-              <span class="mono row-num">06</span>
-              <span><span class="row-title">Weber</span><span class="row-scope">Logo System</span></span>
-              <span class="mono row-count">02 plates</span>
-              <span class="row-arrow" aria-hidden="true">↗</span>
-            </button>
-          </div>
-          <aside class="preview" aria-label="Active project preview">
-            <div class="preview-frame">
-              <img id="previewImg" src="assets/projects/festival-couples/festival-couples-02.webp" alt="Festival Couples identity preview" loading="lazy" decoding="async">
-            </div>
-            <div class="preview-cap mono">
-              <span id="previewTitle">01 · Festival Couples</span>
-              <span id="previewCount">12 plates</span>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
 
-    <section id="logos" aria-labelledby="logosTitle">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num mono">03 / Archive</div>
-            <h2 id="logosTitle">Logo <span class="serif-it" style="color: var(--muted);">Specimens</span></h2>
+        <div class="md:px-6 md:border-r md:border-stone">
+          <div class="flex items-baseline justify-between mb-3">
+            <span class="font-mono text-xs text-terracotta">02</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Weeks 02–03</span>
           </div>
-          <div class="filters mono" role="group" aria-label="Filter logos">
-            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="chip" type="button" data-filter="mark" aria-pressed="false">Marks</button>
-            <button class="chip" type="button" data-filter="wordmark" aria-pressed="false">Wordmarks</button>
-            <button class="chip" type="button" data-filter="monogram" aria-pressed="false">Monograms</button>
-          </div>
+          <h3 class="font-sans font-semibold text-lg tracking-tight text-ink">Mark &amp; System</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed">
+            Constructing the primary symbol, wordmark, typographic hierarchy, and color architecture in real contexts.
+          </p>
         </div>
-        <div class="logo-grid" id="logoGrid">
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/asset-1-2.png" alt="Nimble Town logo" loading="lazy" decoding="async"><figcaption>Nimble Town</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-1.png" alt="ReAbility logo" loading="lazy" decoding="async"><figcaption>ReAbility</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-11.png" alt="Shockwave logo" loading="lazy" decoding="async"><figcaption>Shockwave</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-1c.png" alt="Mighty Butterfly logo" loading="lazy" decoding="async"><figcaption>Mighty Butterfly</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-2.png" alt="Uniquee logo" loading="lazy" decoding="async"><figcaption>Uniquee</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-2c.png" alt="Beasture logo" loading="lazy" decoding="async"><figcaption>Beasture</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-3.png" alt="Argaman logo" loading="lazy" decoding="async"><figcaption>Argaman</figcaption></figure>
-          <figure class="logo-cell" data-cat="monogram"><img src="assets/logos/asset-3c.png" alt="O'Bako logo" loading="lazy" decoding="async"><figcaption>O'Bako</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-4.png" alt="Foliage logo" loading="lazy" decoding="async"><figcaption>Foliage</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-4c.png" alt="Teqevo logo" loading="lazy" decoding="async"><figcaption>Teqevo</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-5.png" alt="Monda logo" loading="lazy" decoding="async"><figcaption>Monda</figcaption></figure>
-          <figure class="logo-cell" data-cat="monogram"><img src="assets/logos/asset-5c.png" alt="Hey logo" loading="lazy" decoding="async"><figcaption>Hey</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-5cc.png" alt="Alkaa logo" loading="lazy" decoding="async"><figcaption>Alkaa</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-6.png" alt="Modavero Designs logo" loading="lazy" decoding="async"><figcaption>Modavero Designs</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-6c.png" alt="Bigger Pepper logo" loading="lazy" decoding="async"><figcaption>Bigger Pepper</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-6cc.png" alt="Bots Journey logo" loading="lazy" decoding="async"><figcaption>Bots Journey</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-7.png" alt="Creativ Mountain logo" loading="lazy" decoding="async"><figcaption>Creativ Mountain</figcaption></figure>
-          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-8.png" alt="Beanstalk logo" loading="lazy" decoding="async"><figcaption>Beanstalk</figcaption></figure>
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/asset-9.png" alt="Glance Works logo" loading="lazy" decoding="async"><figcaption>Glance Works</figcaption></figure>
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/wild-minds-d00a-00a.png" alt="Wild Minds logo" loading="lazy" decoding="async"><figcaption>Wild Minds</figcaption></figure>
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-03.png" alt="Game Engine logo" loading="lazy" decoding="async"><figcaption>Game Engine</figcaption></figure>
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-05.png" alt="New Noble 76 logo" loading="lazy" decoding="async"><figcaption>New Noble 76</figcaption></figure>
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-06.png" alt="Ted Architec logo" loading="lazy" decoding="async"><figcaption>Ted Architec</figcaption></figure>
-          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-10.png" alt="Tactical Mind logo" loading="lazy" decoding="async"><figcaption>Tactical Mind</figcaption></figure>
+
+        <div class="md:pl-6">
+          <div class="flex items-baseline justify-between mb-3">
+            <span class="font-mono text-xs text-terracotta">03</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Week 04</span>
+          </div>
+          <h3 class="font-sans font-semibold text-lg tracking-tight text-ink">Guidelines &amp; Handoff</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed">
+            Delivering production-ready master vectors, print/digital rules, and clear documentation for your team.
+          </p>
         </div>
       </div>
     </section>
 
-    <section id="contact" aria-labelledby="contactTitle">
-      <div class="wrap contact-box">
-        <h2 id="contactTitle">Quiet marks.<br><span class="serif-it">Lasting</span> recall.</h2>
-        <div class="actions">
-          <a class="btn primary" href="https://wa.me/qr/SUT2DKSWBGWLG1" target="_blank" rel="noopener">Message on WhatsApp <span aria-hidden="true">↗</span></a>
-          <button class="btn ghost" type="button" id="copyEmailBtn" data-email="milangasam@gmail.com">Copy milangasam@gmail.com</button>
+    <!-- 4. Selected Work — Interactive Split Ledger & Showcase -->
+    <section id="work" class="max-w-[1440px] mx-auto px-5 sm:px-8 py-16 sm:py-24 border-b border-stone">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted mb-3">02 &nbsp;/ &nbsp;Selected Work</p>
+          <h2 class="font-sans font-semibold text-3xl sm:text-5xl tracking-[-0.03em] text-ink">
+            Case Study <span class="font-serif italic font-normal text-muted">Ledger</span>
+          </h2>
+        </div>
+        <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+          Hover row to preview &middot; Click to open brief
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <!-- Left 7 Columns: Interactive Numbered Index Table -->
+        <div class="lg:col-span-7 border-t border-stone divide-y divide-stone" id="ledgerTable" role="list" aria-label="Selected projects">
+          <!-- Rows injected via JS -->
+        </div>
+
+        <!-- Right 5 Columns: Sticky Architectural Preview Frame -->
+        <div class="lg:col-span-5 lg:sticky lg:top-20">
+          <div id="previewFrame" class="border border-stone bg-paperDark/60 rounded-sm overflow-hidden">
+            <!-- Dynamic Plate Preview -->
+            <div id="previewPoster" class="aspect-[4/3] w-full bg-paperDark border-b border-stone relative overflow-hidden"></div>
+
+            <!-- Metadata & CTA -->
+            <div class="p-6">
+              <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.1em] text-muted mb-2">
+                <span id="previewMeta">Identity &amp; System &middot; 12 plates</span>
+                <span id="previewIndex" class="text-terracotta">01 / 06</span>
+              </div>
+              <h3 id="previewTitle" class="font-sans font-semibold text-2xl tracking-tight text-ink">Festival Couples</h3>
+              <p id="previewDeliverables" class="mt-2 font-mono text-[11px] text-muted leading-relaxed">
+                Brand Identity / Event System / Typography
+              </p>
+
+              <button id="openCaseBtn" type="button" class="mt-6 w-full inline-flex items-center justify-between bg-ink hover:bg-terracotta text-paper text-sm font-medium px-5 py-3.5 rounded-sm transition-colors duration-200">
+                <span>Read Case Study</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- 5. Logo Specimens — Clean Ruled Grid (Foundry Type Specimen Style) -->
+    <section id="archive" class="max-w-[1440px] mx-auto px-5 sm:px-8 py-16 sm:py-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted mb-3">03 &nbsp;/ &nbsp;Archive</p>
+          <h2 class="font-sans font-semibold text-3xl sm:text-5xl tracking-[-0.03em] text-ink">
+            Logo <span class="font-serif italic font-normal text-muted">Specimens</span>
+          </h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em]" role="tablist" aria-label="Filter logo specimens">
+          <button type="button" class="specimen-tab px-3.5 py-2 border border-ink bg-ink text-paper rounded-sm transition" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="specimen-tab px-3.5 py-2 border border-stone text-muted hover:border-ink hover:text-ink rounded-sm transition" data-filter="marks" role="tab" aria-selected="false">Marks</button>
+          <button type="button" class="specimen-tab px-3.5 py-2 border border-stone text-muted hover:border-ink hover:text-ink rounded-sm transition" data-filter="wordmarks" role="tab" aria-selected="false">Wordmarks</button>
+          <button type="button" class="specimen-tab px-3.5 py-2 border border-stone text-muted hover:border-ink hover:text-ink rounded-sm transition" data-filter="monograms" role="tab" aria-selected="false">Monograms</button>
+        </div>
+      </div>
+
+      <!-- 4-Column Hairline-Bordered Grid -->
+      <div class="border-t border-l border-stone grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4" id="specimenGrid">
+        <!-- Specimen cells injected via JS -->
+      </div>
+    </section>
+
+    <!-- 6. Direct Inquiry Footer (Full-Bleed Ink Black) -->
+    <footer id="inquire" class="bg-ink text-paper mt-12">
+      <div class="max-w-[1440px] mx-auto px-5 sm:px-8 pt-20 sm:pt-28 pb-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end pb-16 sm:pb-20 border-b border-white/15">
+          <div class="lg:col-span-8">
+            <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-terracotta mb-5">04 &nbsp;/ &nbsp;Direct Inquiry</p>
+            <h2 class="font-sans font-semibold text-[clamp(2.5rem,6vw,5.2rem)] leading-[0.98] tracking-[-0.035em] text-paper">
+              Let’s build something <span class="font-serif italic font-normal text-paper/80">unmistakable.</span>
+            </h2>
+          </div>
+
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <a href="https://wa.me/qr/SUT2DKSWBGWLG1" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-between bg-terracotta hover:bg-[#b53e25] text-paper text-sm font-medium px-6 py-4 rounded-sm transition-colors">
+              <span>Message on WhatsApp</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <div class="w-full flex items-center justify-between border border-white/20 rounded-sm p-1 pl-5">
+              <a href="mailto:milangasam@gmail.com" class="font-mono text-xs sm:text-sm text-paper/90 hover:text-white truncate">
+                milangasam@gmail.com
+              </a>
+              <button id="copyEmailBtn" type="button" class="shrink-0 bg-white/10 hover:bg-white/20 text-paper font-mono text-[11px] uppercase tracking-[0.08em] px-4 py-2.5 rounded-sm transition">
+                Copy
+              </button>
+            </div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-white/45 mt-1">
+              Typical response within 24 hours &middot; GMT+5:30
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-[0.1em] text-white/50">
+          <p>© <span id="copyrightYear">2026</span> MilangaSam® — Brand &amp; Logo Design</p>
+          <div class="flex flex-wrap items-center gap-6">
+            <a href="#index" class="hover:text-paper transition">Index</a>
+            <a href="#work" class="hover:text-paper transition">Work</a>
+            <a href="#archive" class="hover:text-paper transition">Archive</a>
+            <a href="#index" class="hover:text-terracotta transition">Top ↑</a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </main>
 
-  <footer class="wrap mono">
-    <span>© <span id="yr">2026</span> MilangaSam®</span>
-    <span>Kandy · Sri Lanka</span>
-  </footer>
+  <!-- Full-Screen Slide-Over Case Study Drawer -->
+  <div id="caseDrawer" class="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="fixed inset-0 bg-ink/60 backdrop-blur-[2px]" data-close-drawer></div>
 
-  <div class="scrim" id="drawerScrim" hidden>
-    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
-      <div class="drawer-top">
-        <div>
-          <div class="drawer-meta mono" id="drawerMeta">01 / Identity &amp; System</div>
-          <h3 id="drawerTitle">Festival Couples</h3>
+    <div id="drawerPanel" class="relative z-10 w-full max-w-3xl bg-paper text-ink h-full overflow-y-auto transform translate-x-full border-l border-stone flex flex-col">
+      <!-- Drawer Header -->
+      <div class="sticky top-0 z-20 bg-paper/95 backdrop-blur-md border-b border-stone px-6 sm:px-8 h-16 flex items-center justify-between">
+        <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-muted flex items-center gap-3">
+          <span id="drawerIndex" class="text-terracotta">01 / 06</span>
+          <span>&middot;</span>
+          <span id="drawerCategory">Identity &amp; System</span>
         </div>
-        <button class="btn ghost mono" type="button" id="closeDrawer">Close [Esc]</button>
+        <button id="closeDrawerBtn" type="button" class="font-mono text-[11px] uppercase tracking-[0.1em] border border-stone hover:border-ink px-3.5 py-1.5 rounded-sm transition" aria-label="Close case study">
+          Close [ESC]
+        </button>
       </div>
-      <p class="drawer-summary" id="drawerSummary"></p>
-      <div class="deliverables" id="drawerDeliverables"></div>
-      <div class="drawer-stage">
-        <img id="drawerImg" src="" alt="" loading="lazy" decoding="async">
+
+      <!-- Drawer Content -->
+      <div class="p-6 sm:p-10 flex-1">
+        <div class="flex items-baseline justify-between gap-4 mb-6">
+          <h3 id="drawerTitle" class="font-sans font-semibold text-3xl sm:text-5xl tracking-[-0.03em] text-ink">Project</h3>
+          <span id="drawerCount" class="font-mono text-xs text-muted">12 plates</span>
+        </div>
+
+        <!-- Keyboard-Navigable Gallery Frame -->
+        <div class="border border-stone rounded-sm overflow-hidden mb-8">
+          <div id="drawerGalleryFrame" class="aspect-[16/10] w-full bg-paperDark relative overflow-hidden">
+            <img id="drawerPlate" src="" alt="" class="w-full h-full object-contain" loading="lazy" decoding="async" />
+          </div>
+          <div class="bg-paperDark/70 border-t border-stone px-4 py-3 flex items-center justify-between font-mono text-[11px] text-muted">
+            <span id="drawerFrameCaption">Plate 01 / 12</span>
+            <div class="flex items-center gap-2">
+              <button id="galleryPrevBtn" type="button" class="px-2.5 py-1 border border-stone hover:border-ink text-ink rounded-sm transition" aria-label="Previous plate">←</button>
+              <button id="galleryNextBtn" type="button" class="px-2.5 py-1 border border-stone hover:border-ink text-ink rounded-sm transition" aria-label="Next plate">→</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Detail -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pb-8 border-b border-stone">
+          <div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-2.5">01 &nbsp;The Project</p>
+            <p id="drawerBrief" class="text-sm leading-[1.7] text-ink/90"></p>
+          </div>
+          <div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-terracotta mb-2.5">02 &nbsp;The Plates</p>
+            <p id="drawerPlatesNote" class="text-sm leading-[1.7] text-ink/90"></p>
+          </div>
+        </div>
+
+        <!-- Deliverables -->
+        <div class="pt-6">
+          <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-3">Deliverables</p>
+          <div id="drawerDeliverables" class="flex flex-wrap gap-2"></div>
+        </div>
       </div>
-      <div class="drawer-controls mono">
-        <button class="btn ghost" type="button" id="prevPlate" aria-label="Previous plate">← Prev</button>
-        <span id="plateCounter">1 / 1</span>
-        <button class="btn ghost" type="button" id="nextPlate" aria-label="Next plate">Next →</button>
+
+      <!-- Drawer Footer Navigation -->
+      <div class="border-t border-stone px-6 sm:px-8 py-4 bg-paperDark/40 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.1em]">
+        <button id="drawerPrevProject" type="button" class="hover:text-terracotta transition">← Previous Project</button>
+        <button id="drawerNextProject" type="button" class="hover:text-terracotta transition">Next Project →</button>
       </div>
-      <div class="thumbs" id="drawerThumbs"></div>
-      <div class="drawer-foot mono">
-        <button type="button" id="prevProject">← Previous Project</button>
-        <button type="button" id="nextProject">Next Project →</button>
-      </div>
-    </aside>
+    </div>
   </div>
 
-  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-ink text-paper font-mono text-[11px] uppercase tracking-[0.1em] px-5 py-3 rounded-sm shadow-xl opacity-0 pointer-events-none transition duration-300" role="status" aria-live="polite">
+    Email copied to clipboard
+  </div>
 
   <script>
-    // Project data: plate lists mirror the real files in assets/projects/.
+    /* -------------------------------------------------------------------------
+       1. Live Kandy (LK) Local Time (Sri Lanka Standard Time, UTC+5:30)
+    ------------------------------------------------------------------------- */
+    function updateColomboTime() {
+      try {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Asia/Colombo',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: false
+        });
+        const formatted = formatter.format(now);
+        const desktop = document.getElementById('colomboClock');
+        const mobile = document.getElementById('colomboClockMobile');
+        if (desktop) desktop.textContent = formatted;
+        if (mobile) mobile.textContent = formatted;
+      } catch {
+        // Fallback if Intl timezone is unavailable
+      }
+    }
+    updateColomboTime();
+    setInterval(updateColomboTime, 1000);
+
+    /* -------------------------------------------------------------------------
+       2. Project Data (real plate files in assets/projects/)
+    ------------------------------------------------------------------------- */
+    const platePath = (folder, file) => `assets/projects/${folder}/${file}.webp`;
+    const series = (folder, prefix, nums) => nums.map((n) => platePath(folder, `${prefix}-${String(n).padStart(2, '0')}`));
+
     const PROJECTS = [
       {
-        id: "festival-couples", num: "01", title: "Festival Couples", scope: "Identity & System",
-        summary: "Music, romance and festival nights, turned into one glowing identity.",
-        deliverables: ["Brand Identity", "Event System", "Social Templates", "Typography"],
-        plates: Array.from({length: 12}, (_, i) => `assets/projects/festival-couples/festival-couples-${String(i + 2).padStart(2, "0")}.webp`)
+        num: '01',
+        title: 'Festival Couples',
+        category: 'Identity & System',
+        deliverables: ['Brand Identity', 'Event System', 'Social Templates', 'Typography'],
+        brief: 'Music, romance and festival nights, turned into one glowing identity.',
+        plates: series('festival-couples', 'festival-couples', [2,3,4,5,6,7,8,9,10,11,12,13])
       },
       {
-        id: "black-fennel", num: "02", title: "Black Fennel", scope: "Brand & Packaging",
-        summary: "A bold coffee brand in warm orange and black, from packaging to the cafe wall.",
-        deliverables: ["Logo Mark", "Packaging", "Colour Palette", "Brand Book"],
-        plates: Array.from({length: 10}, (_, i) => `assets/projects/black-fennel/black-fennel-${String(i + 2).padStart(2, "0")}.webp`)
+        num: '02',
+        title: 'Black Fennel',
+        category: 'Brand & Packaging',
+        deliverables: ['Logo Mark', 'Packaging', 'Colour Palette', 'Brand Book'],
+        brief: 'A bold coffee brand in warm orange and black, from packaging to the cafe wall.',
+        plates: series('black-fennel', 'black-fennel', [2,3,4,5,6,7,8,9,10,11])
       },
       {
-        id: "shift", num: "03", title: "Shift", scope: "Visual Identity",
-        summary: "A high-energy identity for a gaming focus supplement, in neon on black.",
-        deliverables: ["Visual System", "Icon Grid", "Motion Cues", "Guidelines"],
-        plates: Array.from({length: 12}, (_, i) => `assets/projects/shift/shift-${String(i + 2).padStart(2, "0")}.webp`)
+        num: '03',
+        title: 'Shift',
+        category: 'Visual Identity',
+        deliverables: ['Visual System', 'Icon Grid', 'Motion Cues', 'Guidelines'],
+        brief: 'A high-energy identity for a gaming focus supplement, in neon on black.',
+        plates: series('shift', 'shift', [2,3,4,5,6,7,8,9,10,11,12,13])
       },
       {
-        id: "vikilis", num: "04", title: "Vikilis", scope: "Identity & Collateral",
-        summary: "A gold monogram and quiet packaging for a fine jewellery brand.",
-        deliverables: ["Wordmark", "Editorial Grid", "Art Direction", "Stationery"],
-        // 05 is missing from the asset set
-        plates: [2,3,4,6,7,8,9,10,11,12,13].map(n => `assets/projects/vikilis/vikilis-${String(n).padStart(2, "0")}.webp`)
+        num: '04',
+        title: 'Vikilis',
+        category: 'Identity & Collateral',
+        deliverables: ['Wordmark', 'Editorial Grid', 'Art Direction', 'Stationery'],
+        brief: 'A gold monogram and quiet packaging for a fine jewellery brand.',
+        // plate 05 is missing from the asset set
+        plates: series('vikilis', 'vikilis', [2,3,4,6,7,8,9,10,11,12,13])
       },
       {
-        id: "agualuna", num: "05", title: "Agua Luna", scope: "Mark & Direction",
-        summary: "A sunlit badge and a bold pattern for a coffee villa.",
-        deliverables: ["Emblem Design", "Label System", "Typography"],
-        plates: ["assets/projects/agualuna/agualuna-02.webp", "assets/projects/agualuna/agualuna-03.webp"]
+        num: '05',
+        title: 'Agua Luna',
+        category: 'Mark & Direction',
+        deliverables: ['Emblem Design', 'Label System', 'Typography'],
+        brief: 'A sunlit badge and a bold pattern for a coffee villa.',
+        plates: [platePath('agualuna', 'agualuna-02'), platePath('agualuna', 'agualuna-03')]
       },
       {
-        id: "weber", num: "06", title: "Weber", scope: "Logo System",
-        summary: "A sharp, confident identity for a digital consulting firm.",
-        deliverables: ["Monogram", "Grid Specs", "Signage"],
-        plates: ["assets/projects/weber/weber-02.webp", "assets/projects/weber/weber-03.webp"]
+        num: '06',
+        title: 'Weber',
+        category: 'Logo System',
+        deliverables: ['Monogram', 'Grid Specs', 'Signage'],
+        brief: 'A sharp, confident identity for a digital consulting firm.',
+        plates: [platePath('weber', 'weber-02'), platePath('weber', 'weber-03')]
       }
     ];
 
-    const ledgerEl = document.getElementById("projectLedger");
-    const rows = [...ledgerEl.querySelectorAll(".row")];
-    const previewImg = document.getElementById("previewImg");
-    const previewTitle = document.getElementById("previewTitle");
-    const previewCount = document.getElementById("previewCount");
+    /* -------------------------------------------------------------------------
+       3. Logo Specimen Data (real files in assets/logos/)
+    ------------------------------------------------------------------------- */
+    const SPECIMENS = [
+      { file: 'asset-1-2', name: 'Nimble Town', type: 'marks' },
+      { file: 'asset-1', name: 'ReAbility', type: 'wordmarks' },
+      { file: 'asset-11', name: 'Shockwave', type: 'wordmarks' },
+      { file: 'asset-1c', name: 'Mighty Butterfly', type: 'wordmarks' },
+      { file: 'asset-2', name: 'Uniquee', type: 'wordmarks' },
+      { file: 'asset-2c', name: 'Beasture', type: 'wordmarks' },
+      { file: 'asset-3', name: 'Argaman', type: 'wordmarks' },
+      { file: 'asset-3c', name: "O'Bako", type: 'monograms' },
+      { file: 'asset-4', name: 'Foliage', type: 'wordmarks' },
+      { file: 'asset-4c', name: 'Teqevo', type: 'wordmarks' },
+      { file: 'asset-5', name: 'Monda', type: 'wordmarks' },
+      { file: 'asset-5c', name: 'Hey', type: 'monograms' },
+      { file: 'asset-5cc', name: 'Alkaa', type: 'wordmarks' },
+      { file: 'asset-6', name: 'Modavero Designs', type: 'wordmarks' },
+      { file: 'asset-6c', name: 'Bigger Pepper', type: 'wordmarks' },
+      { file: 'asset-6cc', name: 'Bots Journey', type: 'wordmarks' },
+      { file: 'asset-7', name: 'Creativ Mountain', type: 'wordmarks' },
+      { file: 'asset-8', name: 'Beanstalk', type: 'wordmarks' },
+      { file: 'asset-9', name: 'Glance Works', type: 'marks' },
+      { file: 'wild-minds-d00a-00a', name: 'Wild Minds', type: 'marks' },
+      { file: 'new-logos-03', name: 'Game Engine', type: 'marks' },
+      { file: 'new-logos-05', name: 'New Noble 76', type: 'marks' },
+      { file: 'new-logos-06', name: 'Ted Architec', type: 'marks' },
+      { file: 'new-logos-10', name: 'Tactical Mind', type: 'marks' }
+    ];
 
-    const scrim = document.getElementById("drawerScrim");
-    const drawerTitle = document.getElementById("drawerTitle");
-    const drawerMeta = document.getElementById("drawerMeta");
-    const drawerSummary = document.getElementById("drawerSummary");
-    const drawerDeliverables = document.getElementById("drawerDeliverables");
-    const drawerImg = document.getElementById("drawerImg");
-    const drawerThumbs = document.getElementById("drawerThumbs");
-    const plateCounter = document.getElementById("plateCounter");
+    /* -------------------------------------------------------------------------
+       4. Render Split Ledger & Sticky Preview
+    ------------------------------------------------------------------------- */
+    const ledgerTable = document.getElementById('ledgerTable');
+    const previewPoster = document.getElementById('previewPoster');
+    const previewMeta = document.getElementById('previewMeta');
+    const previewIndex = document.getElementById('previewIndex');
+    const previewTitle = document.getElementById('previewTitle');
+    const previewDeliverables = document.getElementById('previewDeliverables');
+    let activeIdx = 0;
 
-    let activeProjectIdx = 0;
-    let activePlateIdx = 0;
-    let lastFocus = null;
+    ledgerTable.innerHTML = PROJECTS.map((p, idx) => `
+      <div role="listitem">
+        <button type="button" class="ledger-row w-full text-left py-6 sm:py-7 px-3 flex items-center justify-between gap-4 group ${idx === 0 ? 'is-active' : ''}" data-project-idx="${idx}" aria-haspopup="dialog">
+          <div class="flex items-baseline gap-5 sm:gap-8 min-w-0">
+            <span class="font-mono text-xs text-muted shrink-0">${p.num}</span>
+            <div class="min-w-0">
+              <h3 class="font-sans font-semibold text-2xl sm:text-3xl tracking-[-0.03em] text-ink truncate">${p.title}</h3>
+              <p class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted mt-1 sm:hidden">${p.category} &middot; ${p.plates.length} plates</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-6 shrink-0">
+            <span class="hidden sm:inline font-mono text-[11px] uppercase tracking-[0.08em] text-muted">${p.category}</span>
+            <span class="hidden md:inline font-mono text-xs text-muted tabular-nums">${String(p.plates.length).padStart(2, '0')} plates</span>
+            <span class="row-arrow text-lg text-ink transition-transform duration-200" aria-hidden="true">↗</span>
+          </div>
+        </button>
+      </div>
+    `).join('');
 
-    function setPreview(idx) {
-      activeProjectIdx = idx;
+    function setActivePreview(idx) {
+      activeIdx = idx;
       const p = PROJECTS[idx];
-      previewImg.src = p.plates[0];
-      previewImg.alt = `${p.title} identity preview`;
-      previewTitle.textContent = `${p.num} · ${p.title}`;
-      previewCount.textContent = `${p.plates.length} plates`;
-      rows.forEach((el, i) => el.setAttribute("aria-selected", String(i === idx)));
+
+      document.querySelectorAll('.ledger-row').forEach((row) => {
+        row.classList.toggle('is-active', Number(row.dataset.projectIdx) === idx);
+      });
+
+      previewPoster.innerHTML = `<img class="preview-fade w-full h-full object-cover" src="${p.plates[0]}" alt="${p.title} identity preview" loading="lazy" decoding="async" />`;
+      previewMeta.textContent = `${p.category} · ${p.plates.length} plates`;
+      previewIndex.textContent = `${p.num} / 0${PROJECTS.length}`;
+      previewTitle.textContent = p.title;
+      previewDeliverables.textContent = p.deliverables.join(' / ');
     }
 
-    function renderPlate() {
-      const p = PROJECTS[activeProjectIdx];
-      drawerImg.src = p.plates[activePlateIdx];
-      drawerImg.alt = `${p.title}, plate ${activePlateIdx + 1} of ${p.plates.length}`;
-      plateCounter.textContent = `${activePlateIdx + 1} / ${p.plates.length}`;
-      drawerThumbs.querySelectorAll("button").forEach((btn, i) => {
-        btn.setAttribute("aria-current", String(i === activePlateIdx));
-      });
+    setActivePreview(0);
+
+    ledgerTable.addEventListener('mouseover', (e) => {
+      const btn = e.target.closest('.ledger-row');
+      if (btn) setActivePreview(Number(btn.dataset.projectIdx));
+    });
+
+    ledgerTable.addEventListener('focusin', (e) => {
+      const btn = e.target.closest('.ledger-row');
+      if (btn) setActivePreview(Number(btn.dataset.projectIdx));
+    });
+
+    ledgerTable.addEventListener('click', (e) => {
+      const btn = e.target.closest('.ledger-row');
+      if (btn) openDrawer(Number(btn.dataset.projectIdx));
+    });
+
+    document.getElementById('openCaseBtn').addEventListener('click', () => openDrawer(activeIdx));
+
+    /* -------------------------------------------------------------------------
+       5. Slide-Over Case Study Drawer (with Keyboard Plate Navigation)
+    ------------------------------------------------------------------------- */
+    const drawer = document.getElementById('caseDrawer');
+    const drawerIndex = document.getElementById('drawerIndex');
+    const drawerCategory = document.getElementById('drawerCategory');
+    const drawerTitle = document.getElementById('drawerTitle');
+    const drawerCount = document.getElementById('drawerCount');
+    const drawerGalleryFrame = document.getElementById('drawerGalleryFrame');
+    const drawerPlate = document.getElementById('drawerPlate');
+    const drawerFrameCaption = document.getElementById('drawerFrameCaption');
+    const drawerBrief = document.getElementById('drawerBrief');
+    const drawerPlatesNote = document.getElementById('drawerPlatesNote');
+    const drawerDeliverables = document.getElementById('drawerDeliverables');
+
+    let drawerProjectIdx = 0;
+    let drawerPlateIdx = 0;
+    let lastFocused = null;
+
+    function renderDrawerPlate() {
+      const p = PROJECTS[drawerProjectIdx];
+      drawerPlate.src = p.plates[drawerPlateIdx];
+      drawerPlate.alt = `${p.title}, plate ${drawerPlateIdx + 1} of ${p.plates.length}`;
+      drawerFrameCaption.textContent = `Plate ${String(drawerPlateIdx + 1).padStart(2, '0')} / ${String(p.plates.length).padStart(2, '0')}`;
     }
 
     function stepPlate(delta) {
-      const len = PROJECTS[activeProjectIdx].plates.length;
-      activePlateIdx = (activePlateIdx + delta + len) % len;
-      renderPlate();
+      const len = PROJECTS[drawerProjectIdx].plates.length;
+      drawerPlateIdx = (drawerPlateIdx + delta + len) % len;
+      renderDrawerPlate();
     }
 
     function openDrawer(idx) {
-      if (scrim.hidden) lastFocus = document.activeElement;
-      activeProjectIdx = idx;
-      activePlateIdx = 0;
-      const p = PROJECTS[idx];
-      setPreview(idx);
-      drawerMeta.textContent = `${p.num} / ${p.scope}`;
+      drawerProjectIdx = (idx + PROJECTS.length) % PROJECTS.length;
+      drawerPlateIdx = 0;
+      const p = PROJECTS[drawerProjectIdx];
+      setActivePreview(drawerProjectIdx);
+
+      drawerIndex.textContent = `${p.num} / 0${PROJECTS.length}`;
+      drawerCategory.textContent = p.category;
       drawerTitle.textContent = p.title;
-      drawerSummary.textContent = p.summary;
-      drawerDeliverables.innerHTML = p.deliverables.map(d => `<span class="mono">${d}</span>`).join("");
-      drawerThumbs.innerHTML = "";
-      p.plates.forEach((src, i) => {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.setAttribute("aria-label", `Show plate ${i + 1}`);
-        b.innerHTML = `<img src="${src}" alt="" loading="lazy" decoding="async">`;
-        b.addEventListener("click", () => { activePlateIdx = i; renderPlate(); });
-        drawerThumbs.appendChild(b);
-      });
-      renderPlate();
-      scrim.hidden = false;
-      document.body.style.overflow = "hidden";
-      requestAnimationFrame(() => scrim.classList.add("is-open"));
-      document.getElementById("closeDrawer").focus();
+      drawerCount.textContent = `${p.plates.length} plates`;
+      drawerBrief.textContent = p.brief;
+      drawerPlatesNote.textContent = `${p.plates.length} plates of identity work. Step through them with ← → or the arrows above.`;
+      drawerDeliverables.innerHTML = p.deliverables.map((d) =>
+        `<span class="font-mono text-[11px] uppercase tracking-[0.06em] border border-stone px-3 py-1.5 rounded-sm text-ink">${d}</span>`
+      ).join('');
+
+      renderDrawerPlate();
+
+      if (drawer.hidden) {
+        lastFocused = document.activeElement;
+        drawer.hidden = false;
+        document.body.style.overflow = 'hidden';
+        requestAnimationFrame(() => drawer.classList.add('is-open'));
+        document.getElementById('closeDrawerBtn').focus();
+      }
     }
 
     function closeDrawer() {
-      scrim.classList.remove("is-open");
-      document.body.style.overflow = "";
-      setTimeout(() => { scrim.hidden = true; }, 280);
-      if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+      drawer.classList.remove('is-open');
+      setTimeout(() => {
+        drawer.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocused) lastFocused.focus();
+      }, 280);
     }
 
-    rows.forEach((row, idx) => {
-      row.addEventListener("mouseenter", () => setPreview(idx));
-      row.addEventListener("focus", () => setPreview(idx));
-      row.addEventListener("click", () => openDrawer(idx));
+    document.getElementById('closeDrawerBtn').addEventListener('click', closeDrawer);
+    document.querySelector('[data-close-drawer]').addEventListener('click', closeDrawer);
+    document.getElementById('galleryPrevBtn').addEventListener('click', () => stepPlate(-1));
+    document.getElementById('galleryNextBtn').addEventListener('click', () => stepPlate(1));
+    document.getElementById('drawerPrevProject').addEventListener('click', () => openDrawer(drawerProjectIdx - 1));
+    document.getElementById('drawerNextProject').addEventListener('click', () => openDrawer(drawerProjectIdx + 1));
+
+    document.addEventListener('keydown', (e) => {
+      if (drawer.hidden) return;
+      if (e.key === 'Escape') closeDrawer();
+      if (e.key === 'ArrowRight') { e.preventDefault(); stepPlate(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stepPlate(-1); }
     });
 
-    document.getElementById("closeDrawer").addEventListener("click", closeDrawer);
-    scrim.addEventListener("click", (e) => { if (e.target === scrim) closeDrawer(); });
-    document.getElementById("prevPlate").addEventListener("click", () => stepPlate(-1));
-    document.getElementById("nextPlate").addEventListener("click", () => stepPlate(1));
-    document.getElementById("prevProject").addEventListener("click", () => openDrawer((activeProjectIdx - 1 + PROJECTS.length) % PROJECTS.length));
-    document.getElementById("nextProject").addEventListener("click", () => openDrawer((activeProjectIdx + 1) % PROJECTS.length));
+    /* -------------------------------------------------------------------------
+       6. Render Logo Specimen Grid & Filter Tabs
+    ------------------------------------------------------------------------- */
+    const specimenGrid = document.getElementById('specimenGrid');
+    specimenGrid.innerHTML = SPECIMENS.map((s, i) => `
+      <div class="specimen-cell border-r border-b border-stone aspect-[4/3] p-5 flex flex-col justify-between bg-paper" data-type="${s.type}">
+        <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.1em] specimen-meta text-muted">
+          <span>${String(i + 1).padStart(2, '0')}</span>
+          <span>${s.type.slice(0, -1)}</span>
+        </div>
+        <div class="flex items-center justify-center flex-1 min-h-0 py-3">
+          <img src="assets/logos/${s.file}.png" alt="${s.name} logo" class="max-h-16 max-w-full w-auto object-contain" loading="lazy" decoding="async" />
+        </div>
+        <div class="font-mono text-[10px] uppercase tracking-[0.1em] specimen-meta text-muted truncate">${s.name}</div>
+      </div>
+    `).join('');
 
-    document.addEventListener("keydown", (e) => {
-      if (scrim.hidden) return;
-      if (e.key === "Escape") closeDrawer();
-      if (e.key === "ArrowLeft") stepPlate(-1);
-      if (e.key === "ArrowRight") stepPlate(1);
-    });
-
-    // Logo filters
-    document.querySelectorAll(".chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
-        chip.setAttribute("aria-pressed", "true");
-        const filter = chip.dataset.filter;
-        document.querySelectorAll(".logo-cell").forEach((cell) => {
-          cell.hidden = !(filter === "all" || cell.dataset.cat === filter);
+    document.querySelectorAll('.specimen-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const filter = tab.dataset.filter;
+        document.querySelectorAll('.specimen-tab').forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('bg-ink', active);
+          t.classList.toggle('text-paper', active);
+          t.classList.toggle('border-ink', active);
+          t.classList.toggle('text-muted', !active);
+          t.classList.toggle('border-stone', !active);
+        });
+        document.querySelectorAll('.specimen-cell').forEach((cell) => {
+          const show = filter === 'all' || cell.dataset.type === filter;
+          cell.dataset.hidden = String(!show);
         });
       });
     });
 
-    // Copy email + toast
-    const toast = document.getElementById("toast");
+    /* -------------------------------------------------------------------------
+       7. Copy Email Action + Toast
+    ------------------------------------------------------------------------- */
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const toast = document.getElementById('toast');
     let toastTimer;
+
     function showToast(msg) {
       toast.textContent = msg;
-      toast.hidden = false;
+      toast.classList.remove('opacity-0');
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+      toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 2200);
     }
 
-    document.getElementById("copyEmailBtn").addEventListener("click", async (e) => {
-      const btn = e.currentTarget;
-      const email = btn.dataset.email;
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = 'milangasam@gmail.com';
       try {
         await navigator.clipboard.writeText(email);
-        showToast("Email copied to clipboard");
+        copyEmailBtn.textContent = 'Copied';
+        showToast('Email copied to clipboard');
       } catch {
-        const ta = document.createElement("textarea");
+        const ta = document.createElement('textarea');
         ta.value = email;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); showToast("Email copied to clipboard"); }
-        catch { showToast(email); }
+        try {
+          document.execCommand('copy');
+          copyEmailBtn.textContent = 'Copied';
+          showToast('Email copied to clipboard');
+        } catch {
+          showToast('Copy milangasam@gmail.com');
+        }
         document.body.removeChild(ta);
       }
+      setTimeout(() => { copyEmailBtn.textContent = 'Copy'; }, 1800);
     });
 
-    // Live Colombo (Sri Lanka) clock
-    const clockEl = document.getElementById("colomboClock");
-    const fmt = new Intl.DateTimeFormat("en-GB", {
-      timeZone: "Asia/Colombo", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+    /* -------------------------------------------------------------------------
+       8. Mobile Menu & Scroll Progress / Reveal
+    ------------------------------------------------------------------------- */
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileNav.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      mobileMenuBtn.textContent = isHidden ? 'Menu' : 'Close';
     });
-    function tick() { clockEl.textContent = `CMB ${fmt.format(new Date())}`; }
-    tick();
-    setInterval(tick, 1000);
+    mobileNav.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.textContent = 'Menu';
+      });
+    });
 
-    document.getElementById("yr").textContent = String(new Date().getFullYear());
+    const progressRule = document.getElementById('progressRule');
+    window.addEventListener('scroll', () => {
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = total > 0 ? (window.scrollY / total) * 100 : 0;
+      progressRule.style.width = `${pct}%`;
+    }, { passive: true });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    document.getElementById('copyrightYear').textContent = String(new Date().getFullYear());
   </script>
 </body>
 </html>
