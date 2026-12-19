@@ -573,7 +573,12 @@
         category: 'Mark & Direction',
         deliverables: ['Emblem Design', 'Label System', 'Typography'],
         brief: 'A sunlit badge and a bold pattern for a coffee villa.',
-        plates: [platePath('agualuna', 'agualuna-02'), platePath('agualuna', 'agualuna-03')]
+        plates: [
+          platePath('agualuna', 'agualuna-02'),
+          platePath('agualuna', 'agualuna-03'),
+          ...Array.from({ length: 19 }, (_, i) => platePath('agualuna', `agualuna-guideline-${String(i + 1).padStart(2, '0')}`))
+        ],
+        pdf: 'assets/projects/agualuna/agualuna-brand-guidelines.pdf'
       },
       {
         num: '06',
@@ -725,7 +730,9 @@
       drawerPlatesNote.textContent = `${p.plates.length} plates of identity work. Step through them with ← → or the arrows above.`;
       drawerDeliverables.innerHTML = p.deliverables.map((d) =>
         `<span class="font-mono text-[11px] uppercase tracking-[0.06em] border border-stone px-3 py-1.5 rounded-sm text-ink">${d}</span>`
-      ).join('');
+      ).join('') + (p.pdf
+        ? `<a href="${p.pdf}" target="_blank" rel="noopener" class="font-mono text-[11px] uppercase tracking-[0.06em] border border-terracotta text-terracotta px-3 py-1.5 rounded-sm hover:bg-terracotta hover:text-paper transition">Brand Guidelines PDF ↗</a>`
+        : '');
 
       renderDrawerPlate();
 
