@@ -3,74 +3,695 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MilangaSam — Brand &amp; Logo Designer</title>
-<meta name="description" content="Portfolio of MilangaSam: brand identities and logo designs, shaped by minimalism and a love for nature.">
-<meta name="theme-color" content="#07040d">
-<meta property="og:title" content="MilangaSam — Brand &amp; Logo Designer">
-<meta property="og:description" content="Brand identities and logo designs. Quiet shapes, loud ideas.">
-<meta property="og:image" content="assets/projects/festival-couples/festival-couples-03.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2307040d'/%3E%3Ccircle cx='50' cy='50' r='24' fill='%238b5cf6'/%3E%3C/svg%3E">
+<title>MilangaSam — Brand &amp; Logo Monograph</title>
+<meta name="description" content="Brand identities, marks, and editorial systems by MilangaSam, an independent brand and logo designer.">
+<meta name="theme-color" content="#F4F2EE">
+<link rel="canonical" href="https://portfoliox-ycgi.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfoliox-ycgi.onrender.com/">
+<meta property="og:title" content="MilangaSam — Brand &amp; Logo Monograph">
+<meta property="og:description" content="Fewer shapes, stronger ideas. Selected brand identities and marks.">
+<meta property="og:image" content="https://portfoliox-ycgi.onrender.com/assets/projects/festival-couples/festival-couples-03.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F4F2EE'/%3E%3Crect x='18' y='18' width='64' height='64' fill='none' stroke='%23111110' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23C84B31'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Syne:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F4F2EE;
+    --paper-2: #ECE8E1;
+    --ink: #111110;
+    --muted: #5C5953;
+    --line: #D9D5CE;
+    --accent: #C84B31;
+    --max: 1320px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0;
+    font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .mono {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+  }
+  .serif-it { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px); }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
+  /* Top index bar */
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(244, 242, 238, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    min-height: 56px;
+  }
+  .brand { font-weight: 700; letter-spacing: -0.02em; font-size: 1rem; white-space: nowrap; }
+  .brand span { color: var(--accent); }
+  .nav { display: flex; gap: 22px; }
+  .nav a { color: var(--muted); transition: color 0.15s ease; padding: 12px 0; }
+  .nav a:hover { color: var(--ink); }
+  .clock { color: var(--muted); white-space: nowrap; }
+
+  /* Hero */
+  .hero { padding: clamp(44px, 8vw, 96px) 0 clamp(40px, 6vw, 72px); border-bottom: 1px solid var(--line); }
+  .hero-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); margin-bottom: 24px; }
+  .hero-meta .accent { color: var(--accent); }
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(2.8rem, 7.6vw, 6.6rem);
+    line-height: 0.96;
+    letter-spacing: -0.035em;
+    font-weight: 600;
+    max-width: 15ch;
+  }
+  .hero-bottom {
+    margin-top: clamp(28px, 5vw, 52px);
+    display: grid; grid-template-columns: 1.4fr auto; gap: 24px; align-items: end;
+  }
+  .hero-copy { margin: 0; max-width: 52ch; color: var(--muted); font-size: 1.05rem; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 48px; padding: 12px 18px;
+    border: 1px solid var(--ink); font-size: 0.95rem; font-weight: 500;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .btn.primary { background: var(--ink); color: var(--paper); }
+  .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+  .btn.ghost:hover { background: var(--paper-2); }
+
+  .hero-spec {
+    margin-top: clamp(32px, 5vw, 56px);
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--line);
+  }
+  .hero-spec div { padding: 16px 20px 0 0; }
+  .hero-spec div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+  .hero-spec dt { color: var(--muted); margin-bottom: 6px; }
+  .hero-spec dd { margin: 0; font-size: 0.95rem; }
+
+  /* Sections */
+  section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--line); }
+  .sec-head {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+    margin-bottom: 32px; flex-wrap: wrap;
+  }
+  .sec-head h2 { margin: 0; font-size: clamp(1.6rem, 3.2vw, 2.5rem); letter-spacing: -0.025em; font-weight: 600; }
+  .sec-num { color: var(--accent); margin-bottom: 12px; }
+
+  /* Story */
+  .story-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(24px, 5vw, 72px); align-items: start; }
+  .story-lead {
+    font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400;
+    font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.08; letter-spacing: -0.01em; margin: 0;
+  }
+  .chapters { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; }
+  .chapter h3 { margin: 0 0 6px; font-size: 0.95rem; font-weight: 600; letter-spacing: -0.01em; }
+  .chapter p { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
+  .chapter em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; color: var(--ink); }
+
+  /* Work split ledger */
+  .work-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: start; }
+  .ledger { border-top: 1px solid var(--line); }
+  .row {
+    width: 100%; text-align: left;
+    display: grid; grid-template-columns: 48px 1fr auto 24px; gap: 16px; align-items: center;
+    min-height: 44px; padding: 20px 8px; border-bottom: 1px solid var(--line);
+    transition: background 0.15s ease, padding-left 0.15s ease;
+  }
+  .row:hover, .row[aria-selected="true"] { background: var(--paper-2); padding-left: 16px; }
+  .row-num { color: var(--muted); }
+  .row-title { display: block; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
+  .row-scope { display: block; color: var(--muted); font-size: 0.9rem; }
+  .row-count { color: var(--muted); }
+  .row-arrow { color: var(--accent); font-size: 1.1rem; transition: transform 0.2s ease; }
+  .row:hover .row-arrow { transform: translate(3px, -3px); }
+
+  .preview {
+    position: sticky; top: 76px;
+    border: 1px solid var(--line); background: var(--paper-2); padding: 14px;
+  }
+  .preview-frame { aspect-ratio: 4 / 3; overflow: hidden; background: #dedad2; }
+  .preview-frame img { width: 100%; height: 100%; object-fit: cover; }
+  .preview-cap { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; color: var(--muted); }
+
+  /* Logos */
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip {
+    min-height: 44px; padding: 10px 16px; border: 1px solid var(--line); color: var(--muted);
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .chip:hover { border-color: var(--ink); color: var(--ink); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .logo-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    border-top: 1px solid var(--line); border-left: 1px solid var(--line);
+  }
+  .logo-cell {
+    margin: 0; aspect-ratio: 1 / 1; padding: 24px;
+    border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; gap: 16px;
+    background: var(--paper); color: var(--ink);
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+  .logo-cell[hidden] { display: none; }
+  .logo-cell img {
+    max-height: 68px; max-width: 100%; width: auto; object-fit: contain; margin: auto;
+    /* source logos are white-on-transparent: invert + desaturate to read as ink on paper */
+    filter: invert(1) grayscale(1);
+    transition: filter 0.18s ease;
+  }
+  .logo-cell figcaption { color: var(--muted); font-family: "JetBrains Mono", monospace; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.18s ease; }
+  .logo-cell:hover { background: var(--ink); color: var(--paper); }
+  .logo-cell:hover img { filter: none; }
+  .logo-cell:hover figcaption { color: #A8A39B; }
+
+  /* Contact */
+  .contact-box { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; }
+  .contact-box h2 { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.02; letter-spacing: -0.03em; font-weight: 600; }
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: var(--ink); color: var(--paper); padding: 12px 18px; z-index: 80;
+  }
+  .toast[hidden] { display: none; }
+  footer {
+    padding: 24px 0; display: flex; justify-content: space-between; flex-wrap: wrap;
+    gap: 12px; color: var(--muted); border-top: 1px solid var(--line);
+  }
+
+  /* Drawer */
+  .scrim {
+    position: fixed; inset: 0; background: rgba(17, 17, 16, 0.45);
+    z-index: 50; display: flex; justify-content: flex-end;
+    opacity: 0; transition: opacity 0.28s ease;
+  }
+  .scrim[hidden] { display: none; }
+  .scrim.is-open { opacity: 1; }
+  .drawer {
+    width: min(680px, 100vw); height: 100%; overflow-y: auto;
+    background: var(--paper); border-left: 1px solid var(--line);
+    padding: 28px; display: flex; flex-direction: column; gap: 20px;
+    transform: translateX(100%); transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .scrim.is-open .drawer { transform: translateX(0); }
+  .drawer-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+  .drawer-top h3 { margin: 2px 0 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+  .drawer-meta { color: var(--accent); }
+  .drawer-summary { margin: 0; color: var(--muted); }
+  .drawer-stage { aspect-ratio: 16 / 10; background: var(--paper-2); border: 1px solid var(--line); overflow: hidden; }
+  .drawer-stage img { width: 100%; height: 100%; object-fit: cover; }
+  .drawer-controls { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .drawer-controls .btn { min-height: 44px; }
+  .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+  .thumbs button { aspect-ratio: 4 / 3; border: 1px solid var(--line); overflow: hidden; opacity: 0.65; padding: 0; transition: opacity 0.15s ease, border-color 0.15s ease; }
+  .thumbs button:hover { opacity: 1; }
+  .thumbs button[aria-current="true"] { border-color: var(--accent); opacity: 1; }
+  .thumbs img { width: 100%; height: 100%; object-fit: cover; }
+  .deliverables { display: flex; flex-wrap: wrap; gap: 8px; }
+  .deliverables span { border: 1px solid var(--line); padding: 6px 12px; color: var(--muted); }
+  .drawer-foot { border-top: 1px solid var(--line); padding-top: 14px; display: flex; justify-content: space-between; gap: 12px; }
+  .drawer-foot button { padding: 10px 0; min-height: 44px; color: var(--muted); transition: color 0.15s ease; }
+  .drawer-foot button:hover { color: var(--accent); }
+
+  @media (max-width: 900px) {
+    .hero-bottom, .story-grid, .work-grid { grid-template-columns: 1fr; }
+    .chapters { grid-template-columns: 1fr; }
+    .preview { position: static; display: none; }
+    .clock { display: none; }
+    .hero-spec { grid-template-columns: 1fr; }
+    .hero-spec div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px; }
+  }
+  @media (max-width: 560px) {
+    .nav { gap: 14px; }
+    .nav a { font-size: 0.68rem; }
+    .row { grid-template-columns: 32px 1fr 20px; }
+    .row-count { display: none; }
+    .drawer { padding: 20px; }
+  }
+  @media (max-width: 400px) {
+    .wrap { padding: 0 14px; }
+    .topbar-inner { gap: 10px; }
+    .brand { font-size: 0.88rem; }
+    .nav { gap: 9px; }
+    .nav a { font-size: 0.6rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<div class="orb" aria-hidden="true"></div>
-
-<header class="nav" id="nav">
-  <a href="#top" class="mark" aria-label="MilangaSam, back to top">Milanga<span>Sam</span></a>
-  <nav class="glass">
-    <a href="#story">Story</a><a href="#work">Work</a><a href="#logos">Logos</a><a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main id="top">
-  <section class="hero">
-    <h1 class="giant" id="giant" aria-label="MilangaSam"></h1>
-    <p class="hero-sub">Brand identities and logo designs.<br>Fewer shapes, stronger ideas.</p>
-    <a class="scroll-cue" href="#story" aria-label="Scroll to story"><i></i></a>
-  </section>
-
-  <section class="story" id="story">
-    <div class="story-head">
-      <h2>The boy who drew the house first</h2>
-      <p class="note">A story for MilangaSam</p>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand" aria-label="MilangaSam, back to top">Milanga<span>Sam</span><span style="color: var(--muted); font-size: 0.6em; vertical-align: super;">®</span></a>
+      <nav class="nav mono" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#work">Work</a>
+        <a href="#logos">Logos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="clock mono" id="colomboClock" aria-live="off">CMB --:--:--</div>
     </div>
-    <div class="story-body" id="storyBody"></div>
-  </section>
+  </header>
 
-  <section class="work" id="work">
-    <h2 class="big-label">Brand work</h2>
-    <div id="projects"></div>
-  </section>
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap">
+        <div class="hero-meta mono">
+          <span><span class="accent">Fig. 00</span> &nbsp;·&nbsp; Brand &amp; Logo Monograph</span>
+          <span>Selected Identities · 01–06</span>
+        </div>
+        <h1 id="heroTitle">Fewer shapes, <span class="serif-it">stronger</span> ideas.</h1>
+        <div class="hero-bottom">
+          <p class="hero-copy">
+            Independent brand and logo designer building minimalist visual identities: marks, wordmarks and packaging systems designed to stay calm on paper and unmistakable at thumbnail scale.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#work">Explore index <span aria-hidden="true">→</span></a>
+            <a class="btn ghost" href="https://wa.me/qr/SUT2DKSWBGWLG1" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
 
-  <section class="logos" id="logos">
-    <div class="logos-head">
-      <h2 class="big-label">Logo<br>designs</h2>
-      <p>A collection of marks, wordmarks and symbols. Move across them.</p>
-    </div>
-    <div class="logo-grid" id="logoGrid"></div>
-  </section>
+        <dl class="hero-spec mono" aria-label="Practice details">
+          <div>
+            <dt>Discipline</dt>
+            <dd>Brand Identity / Logo Systems / Guidelines</dd>
+          </div>
+          <div>
+            <dt>Base</dt>
+            <dd>Kandy, LK — Working Worldwide</dd>
+          </div>
+          <div>
+            <dt>Experience</dt>
+            <dd>11+ Years Independent Practice</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-  <section class="contact" id="contact">
-    <h2 class="giant-sm">Let’s make something<br>that stays quiet<br>and gets remembered.</h2>
-    <div class="contact-links">
-      <a class="glass pill" href="https://wa.me/qr/SUT2DKSWBGWLG1" target="_blank" rel="noopener">Message on WhatsApp</a>
-      <a class="glass pill" href="mailto:milangasam@gmail.com">milangasam@gmail.com</a>
-    </div>
-    <footer>© <span id="yr"></span> MilangaSam</footer>
-  </section>
-</main>
+    <section id="story" aria-labelledby="storyTitle">
+      <div class="wrap">
+        <div class="sec-num mono">01 / Story</div>
+        <div class="story-grid">
+          <div>
+            <h2 id="storyTitle" class="story-lead">The boy who drew the house first.</h2>
+          </div>
+          <div class="chapters">
+            <div class="chapter">
+              <h3>A hill with no neighbours</h3>
+              <p>Milanga grew up on a quiet hill where the nearest house was a field away. There was no one to copy, so he learned to <em>look</em>: at how a banyan leaf holds the light, at how a single bird could make a whole sky feel arranged.</p>
+            </div>
+            <div class="chapter">
+              <h3>The notebook</h3>
+              <p>He had no screen and no teacher. He had a school notebook and a pencil stub. He drew the same leaf a hundred times, each time with fewer lines, until one line was enough. Nobody told him that was called minimalism. He only knew it felt like <em>honesty</em>.</p>
+            </div>
+            <div class="chapter">
+              <h3>The first house</h3>
+              <p>On the last page he drew a small house with big windows, low and calm, facing the mountains. Beside it, a car with a clean, quiet shape. He did not draw them as wishes. He drew them as <em>plans</em>, and tucked the page back into the notebook.</p>
+            </div>
+            <div class="chapter">
+              <h3>Learning the language</h3>
+              <p>Years later, a borrowed computer gave him new tools, and the same habit: remove everything that is not needed. Friends asked for logos, then shops asked for names, then whole brands asked to be shaped. Every mark he made came from the same place, <em>a leaf, a line, a breath of space</em>.</p>
+            </div>
+            <div class="chapter">
+              <h3>The house, the road</h3>
+              <p>The work grew louder than the boy ever was. And one season, the house from the last page of that notebook was real: wide glass, quiet rooms, a garden he planted himself. The car was parked outside. Neither had come from luck. Both had come from <em>a hundred small, patient lines</em>.</p>
+            </div>
+            <div class="chapter">
+              <h3>Still the same boy</h3>
+              <p>He still draws at dawn, still wipes the page nearly clean before he calls a design finished. He believes the best brand is like the best view from that hill: nothing extra, nothing missing, and <em>full of love for the place it comes from</em>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Project gallery" hidden>
-  <button class="lb-close" aria-label="Close gallery">Close</button>
-  <button class="lb-nav prev" aria-label="Previous image">‹</button>
-  <img alt="" id="lbImg">
-  <button class="lb-nav next" aria-label="Next image">›</button>
-  <div class="lb-cap glass" id="lbCap"></div>
-</div>
-<script src="js/main.js"></script>
+    <section id="work" aria-labelledby="workTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-num mono">02 / Selected Work</div>
+            <h2 id="workTitle">Case Study <span class="serif-it" style="color: var(--muted);">Ledger</span></h2>
+          </div>
+          <span class="mono" style="color: var(--muted);">Hover to preview · Click to open brief</span>
+        </div>
+        <div class="work-grid">
+          <div class="ledger" id="projectLedger" role="list" aria-label="Brand case studies">
+            <button type="button" class="row" data-project="0" role="listitem" aria-selected="true" aria-haspopup="dialog">
+              <span class="mono row-num">01</span>
+              <span><span class="row-title">Festival Couples</span><span class="row-scope">Identity &amp; System</span></span>
+              <span class="mono row-count">12 plates</span>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="row" data-project="1" role="listitem" aria-selected="false" aria-haspopup="dialog">
+              <span class="mono row-num">02</span>
+              <span><span class="row-title">Black Fennel</span><span class="row-scope">Brand &amp; Packaging</span></span>
+              <span class="mono row-count">10 plates</span>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="row" data-project="2" role="listitem" aria-selected="false" aria-haspopup="dialog">
+              <span class="mono row-num">03</span>
+              <span><span class="row-title">Shift</span><span class="row-scope">Visual Identity</span></span>
+              <span class="mono row-count">12 plates</span>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="row" data-project="3" role="listitem" aria-selected="false" aria-haspopup="dialog">
+              <span class="mono row-num">04</span>
+              <span><span class="row-title">Vikilis</span><span class="row-scope">Identity &amp; Collateral</span></span>
+              <span class="mono row-count">11 plates</span>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="row" data-project="4" role="listitem" aria-selected="false" aria-haspopup="dialog">
+              <span class="mono row-num">05</span>
+              <span><span class="row-title">Agua Luna</span><span class="row-scope">Mark &amp; Direction</span></span>
+              <span class="mono row-count">02 plates</span>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="row" data-project="5" role="listitem" aria-selected="false" aria-haspopup="dialog">
+              <span class="mono row-num">06</span>
+              <span><span class="row-title">Weber</span><span class="row-scope">Logo System</span></span>
+              <span class="mono row-count">02 plates</span>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <aside class="preview" aria-label="Active project preview">
+            <div class="preview-frame">
+              <img id="previewImg" src="assets/projects/festival-couples/festival-couples-02.webp" alt="Festival Couples identity preview" loading="lazy" decoding="async">
+            </div>
+            <div class="preview-cap mono">
+              <span id="previewTitle">01 · Festival Couples</span>
+              <span id="previewCount">12 plates</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="logos" aria-labelledby="logosTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-num mono">03 / Archive</div>
+            <h2 id="logosTitle">Logo <span class="serif-it" style="color: var(--muted);">Specimens</span></h2>
+          </div>
+          <div class="filters mono" role="group" aria-label="Filter logos">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="mark" aria-pressed="false">Marks</button>
+            <button class="chip" type="button" data-filter="wordmark" aria-pressed="false">Wordmarks</button>
+            <button class="chip" type="button" data-filter="monogram" aria-pressed="false">Monograms</button>
+          </div>
+        </div>
+        <div class="logo-grid" id="logoGrid">
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/asset-1-2.png" alt="Nimble Town logo" loading="lazy" decoding="async"><figcaption>Nimble Town</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-1.png" alt="ReAbility logo" loading="lazy" decoding="async"><figcaption>ReAbility</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-11.png" alt="Shockwave logo" loading="lazy" decoding="async"><figcaption>Shockwave</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-1c.png" alt="Mighty Butterfly logo" loading="lazy" decoding="async"><figcaption>Mighty Butterfly</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-2.png" alt="Uniquee logo" loading="lazy" decoding="async"><figcaption>Uniquee</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-2c.png" alt="Beasture logo" loading="lazy" decoding="async"><figcaption>Beasture</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-3.png" alt="Argaman logo" loading="lazy" decoding="async"><figcaption>Argaman</figcaption></figure>
+          <figure class="logo-cell" data-cat="monogram"><img src="assets/logos/asset-3c.png" alt="O'Bako logo" loading="lazy" decoding="async"><figcaption>O'Bako</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-4.png" alt="Foliage logo" loading="lazy" decoding="async"><figcaption>Foliage</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-4c.png" alt="Teqevo logo" loading="lazy" decoding="async"><figcaption>Teqevo</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-5.png" alt="Monda logo" loading="lazy" decoding="async"><figcaption>Monda</figcaption></figure>
+          <figure class="logo-cell" data-cat="monogram"><img src="assets/logos/asset-5c.png" alt="Hey logo" loading="lazy" decoding="async"><figcaption>Hey</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-5cc.png" alt="Alkaa logo" loading="lazy" decoding="async"><figcaption>Alkaa</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-6.png" alt="Modavero Designs logo" loading="lazy" decoding="async"><figcaption>Modavero Designs</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-6c.png" alt="Bigger Pepper logo" loading="lazy" decoding="async"><figcaption>Bigger Pepper</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-6cc.png" alt="Bots Journey logo" loading="lazy" decoding="async"><figcaption>Bots Journey</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-7.png" alt="Creativ Mountain logo" loading="lazy" decoding="async"><figcaption>Creativ Mountain</figcaption></figure>
+          <figure class="logo-cell" data-cat="wordmark"><img src="assets/logos/asset-8.png" alt="Beanstalk logo" loading="lazy" decoding="async"><figcaption>Beanstalk</figcaption></figure>
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/asset-9.png" alt="Glance Works logo" loading="lazy" decoding="async"><figcaption>Glance Works</figcaption></figure>
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/wild-minds-d00a-00a.png" alt="Wild Minds logo" loading="lazy" decoding="async"><figcaption>Wild Minds</figcaption></figure>
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-03.png" alt="Game Engine logo" loading="lazy" decoding="async"><figcaption>Game Engine</figcaption></figure>
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-05.png" alt="New Noble 76 logo" loading="lazy" decoding="async"><figcaption>New Noble 76</figcaption></figure>
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-06.png" alt="Ted Architec logo" loading="lazy" decoding="async"><figcaption>Ted Architec</figcaption></figure>
+          <figure class="logo-cell" data-cat="mark"><img src="assets/logos/new-logos-10.png" alt="Tactical Mind logo" loading="lazy" decoding="async"><figcaption>Tactical Mind</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contactTitle">
+      <div class="wrap contact-box">
+        <h2 id="contactTitle">Quiet marks.<br><span class="serif-it">Lasting</span> recall.</h2>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/qr/SUT2DKSWBGWLG1" target="_blank" rel="noopener">Message on WhatsApp <span aria-hidden="true">↗</span></a>
+          <button class="btn ghost" type="button" id="copyEmailBtn" data-email="milangasam@gmail.com">Copy milangasam@gmail.com</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap mono">
+    <span>© <span id="yr">2026</span> MilangaSam®</span>
+    <span>Kandy · Sri Lanka</span>
+  </footer>
+
+  <div class="scrim" id="drawerScrim" hidden>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-top">
+        <div>
+          <div class="drawer-meta mono" id="drawerMeta">01 / Identity &amp; System</div>
+          <h3 id="drawerTitle">Festival Couples</h3>
+        </div>
+        <button class="btn ghost mono" type="button" id="closeDrawer">Close [Esc]</button>
+      </div>
+      <p class="drawer-summary" id="drawerSummary"></p>
+      <div class="deliverables" id="drawerDeliverables"></div>
+      <div class="drawer-stage">
+        <img id="drawerImg" src="" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="drawer-controls mono">
+        <button class="btn ghost" type="button" id="prevPlate" aria-label="Previous plate">← Prev</button>
+        <span id="plateCounter">1 / 1</span>
+        <button class="btn ghost" type="button" id="nextPlate" aria-label="Next plate">Next →</button>
+      </div>
+      <div class="thumbs" id="drawerThumbs"></div>
+      <div class="drawer-foot mono">
+        <button type="button" id="prevProject">← Previous Project</button>
+        <button type="button" id="nextProject">Next Project →</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>
+    // Project data: plate lists mirror the real files in assets/projects/.
+    const PROJECTS = [
+      {
+        id: "festival-couples", num: "01", title: "Festival Couples", scope: "Identity & System",
+        summary: "Music, romance and festival nights, turned into one glowing identity.",
+        deliverables: ["Brand Identity", "Event System", "Social Templates", "Typography"],
+        plates: Array.from({length: 12}, (_, i) => `assets/projects/festival-couples/festival-couples-${String(i + 2).padStart(2, "0")}.webp`)
+      },
+      {
+        id: "black-fennel", num: "02", title: "Black Fennel", scope: "Brand & Packaging",
+        summary: "A bold coffee brand in warm orange and black, from packaging to the cafe wall.",
+        deliverables: ["Logo Mark", "Packaging", "Colour Palette", "Brand Book"],
+        plates: Array.from({length: 10}, (_, i) => `assets/projects/black-fennel/black-fennel-${String(i + 2).padStart(2, "0")}.webp`)
+      },
+      {
+        id: "shift", num: "03", title: "Shift", scope: "Visual Identity",
+        summary: "A high-energy identity for a gaming focus supplement, in neon on black.",
+        deliverables: ["Visual System", "Icon Grid", "Motion Cues", "Guidelines"],
+        plates: Array.from({length: 12}, (_, i) => `assets/projects/shift/shift-${String(i + 2).padStart(2, "0")}.webp`)
+      },
+      {
+        id: "vikilis", num: "04", title: "Vikilis", scope: "Identity & Collateral",
+        summary: "A gold monogram and quiet packaging for a fine jewellery brand.",
+        deliverables: ["Wordmark", "Editorial Grid", "Art Direction", "Stationery"],
+        // 05 is missing from the asset set
+        plates: [2,3,4,6,7,8,9,10,11,12,13].map(n => `assets/projects/vikilis/vikilis-${String(n).padStart(2, "0")}.webp`)
+      },
+      {
+        id: "agualuna", num: "05", title: "Agua Luna", scope: "Mark & Direction",
+        summary: "A sunlit badge and a bold pattern for a coffee villa.",
+        deliverables: ["Emblem Design", "Label System", "Typography"],
+        plates: ["assets/projects/agualuna/agualuna-02.webp", "assets/projects/agualuna/agualuna-03.webp"]
+      },
+      {
+        id: "weber", num: "06", title: "Weber", scope: "Logo System",
+        summary: "A sharp, confident identity for a digital consulting firm.",
+        deliverables: ["Monogram", "Grid Specs", "Signage"],
+        plates: ["assets/projects/weber/weber-02.webp", "assets/projects/weber/weber-03.webp"]
+      }
+    ];
+
+    const ledgerEl = document.getElementById("projectLedger");
+    const rows = [...ledgerEl.querySelectorAll(".row")];
+    const previewImg = document.getElementById("previewImg");
+    const previewTitle = document.getElementById("previewTitle");
+    const previewCount = document.getElementById("previewCount");
+
+    const scrim = document.getElementById("drawerScrim");
+    const drawerTitle = document.getElementById("drawerTitle");
+    const drawerMeta = document.getElementById("drawerMeta");
+    const drawerSummary = document.getElementById("drawerSummary");
+    const drawerDeliverables = document.getElementById("drawerDeliverables");
+    const drawerImg = document.getElementById("drawerImg");
+    const drawerThumbs = document.getElementById("drawerThumbs");
+    const plateCounter = document.getElementById("plateCounter");
+
+    let activeProjectIdx = 0;
+    let activePlateIdx = 0;
+    let lastFocus = null;
+
+    function setPreview(idx) {
+      activeProjectIdx = idx;
+      const p = PROJECTS[idx];
+      previewImg.src = p.plates[0];
+      previewImg.alt = `${p.title} identity preview`;
+      previewTitle.textContent = `${p.num} · ${p.title}`;
+      previewCount.textContent = `${p.plates.length} plates`;
+      rows.forEach((el, i) => el.setAttribute("aria-selected", String(i === idx)));
+    }
+
+    function renderPlate() {
+      const p = PROJECTS[activeProjectIdx];
+      drawerImg.src = p.plates[activePlateIdx];
+      drawerImg.alt = `${p.title}, plate ${activePlateIdx + 1} of ${p.plates.length}`;
+      plateCounter.textContent = `${activePlateIdx + 1} / ${p.plates.length}`;
+      drawerThumbs.querySelectorAll("button").forEach((btn, i) => {
+        btn.setAttribute("aria-current", String(i === activePlateIdx));
+      });
+    }
+
+    function stepPlate(delta) {
+      const len = PROJECTS[activeProjectIdx].plates.length;
+      activePlateIdx = (activePlateIdx + delta + len) % len;
+      renderPlate();
+    }
+
+    function openDrawer(idx) {
+      if (scrim.hidden) lastFocus = document.activeElement;
+      activeProjectIdx = idx;
+      activePlateIdx = 0;
+      const p = PROJECTS[idx];
+      setPreview(idx);
+      drawerMeta.textContent = `${p.num} / ${p.scope}`;
+      drawerTitle.textContent = p.title;
+      drawerSummary.textContent = p.summary;
+      drawerDeliverables.innerHTML = p.deliverables.map(d => `<span class="mono">${d}</span>`).join("");
+      drawerThumbs.innerHTML = "";
+      p.plates.forEach((src, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.setAttribute("aria-label", `Show plate ${i + 1}`);
+        b.innerHTML = `<img src="${src}" alt="" loading="lazy" decoding="async">`;
+        b.addEventListener("click", () => { activePlateIdx = i; renderPlate(); });
+        drawerThumbs.appendChild(b);
+      });
+      renderPlate();
+      scrim.hidden = false;
+      document.body.style.overflow = "hidden";
+      requestAnimationFrame(() => scrim.classList.add("is-open"));
+      document.getElementById("closeDrawer").focus();
+    }
+
+    function closeDrawer() {
+      scrim.classList.remove("is-open");
+      document.body.style.overflow = "";
+      setTimeout(() => { scrim.hidden = true; }, 280);
+      if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+    }
+
+    rows.forEach((row, idx) => {
+      row.addEventListener("mouseenter", () => setPreview(idx));
+      row.addEventListener("focus", () => setPreview(idx));
+      row.addEventListener("click", () => openDrawer(idx));
+    });
+
+    document.getElementById("closeDrawer").addEventListener("click", closeDrawer);
+    scrim.addEventListener("click", (e) => { if (e.target === scrim) closeDrawer(); });
+    document.getElementById("prevPlate").addEventListener("click", () => stepPlate(-1));
+    document.getElementById("nextPlate").addEventListener("click", () => stepPlate(1));
+    document.getElementById("prevProject").addEventListener("click", () => openDrawer((activeProjectIdx - 1 + PROJECTS.length) % PROJECTS.length));
+    document.getElementById("nextProject").addEventListener("click", () => openDrawer((activeProjectIdx + 1) % PROJECTS.length));
+
+    document.addEventListener("keydown", (e) => {
+      if (scrim.hidden) return;
+      if (e.key === "Escape") closeDrawer();
+      if (e.key === "ArrowLeft") stepPlate(-1);
+      if (e.key === "ArrowRight") stepPlate(1);
+    });
+
+    // Logo filters
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+        chip.setAttribute("aria-pressed", "true");
+        const filter = chip.dataset.filter;
+        document.querySelectorAll(".logo-cell").forEach((cell) => {
+          cell.hidden = !(filter === "all" || cell.dataset.cat === filter);
+        });
+      });
+    });
+
+    // Copy email + toast
+    const toast = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+    }
+
+    document.getElementById("copyEmailBtn").addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      const email = btn.dataset.email;
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast("Email copied to clipboard");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = email;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Email copied to clipboard"); }
+        catch { showToast(email); }
+        document.body.removeChild(ta);
+      }
+    });
+
+    // Live Colombo (Sri Lanka) clock
+    const clockEl = document.getElementById("colomboClock");
+    const fmt = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Colombo", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+    });
+    function tick() { clockEl.textContent = `CMB ${fmt.format(new Date())}`; }
+    tick();
+    setInterval(tick, 1000);
+
+    document.getElementById("yr").textContent = String(new Date().getFullYear());
+  </script>
 </body>
 </html>
