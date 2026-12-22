@@ -608,32 +608,38 @@
 
     /* -------------------------------------------------------------------------
        3. Logo Specimen Data (real files in assets/logos/)
+       w = optical width, % of the cell's inner width. Logos are normalised by
+       visual area, not by a shared height/width cap: w = min(78, 37*sqrt(aspect)),
+       so wide wordmarks keep breathing room instead of filling the cell edge to
+       edge, and compact marks render larger instead of shrinking to a fixed
+       height. Nimble Town (tall mark) is capped lower to keep vertical room;
+       the last four marks are bumped up, their files carry empty canvas.
     ------------------------------------------------------------------------- */
     const SPECIMENS = [
-      { file: 'asset-1-2', name: 'Nimble Town', type: 'marks' },
-      { file: 'asset-1', name: 'ReAbility', type: 'wordmarks' },
-      { file: 'asset-11', name: 'Shockwave', type: 'wordmarks' },
-      { file: 'asset-1c', name: 'Mighty Butterfly', type: 'wordmarks' },
-      { file: 'asset-2', name: 'Uniquee', type: 'wordmarks' },
-      { file: 'asset-2c', name: 'Beasture', type: 'wordmarks' },
-      { file: 'asset-3', name: 'Argaman', type: 'wordmarks' },
-      { file: 'asset-3c', name: "O'Bako", type: 'monograms' },
-      { file: 'asset-4', name: 'Foliage', type: 'wordmarks' },
-      { file: 'asset-4c', name: 'Teqevo', type: 'wordmarks' },
-      { file: 'asset-5', name: 'Monda', type: 'wordmarks' },
-      { file: 'asset-5c', name: 'Hey', type: 'monograms' },
-      { file: 'asset-5cc', name: 'Alkaa', type: 'wordmarks' },
-      { file: 'asset-6', name: 'Modavero Designs', type: 'wordmarks' },
-      { file: 'asset-6c', name: 'Bigger Pepper', type: 'wordmarks' },
-      { file: 'asset-6cc', name: 'Bots Journey', type: 'wordmarks' },
-      { file: 'asset-7', name: 'Creativ Mountain', type: 'wordmarks' },
-      { file: 'asset-8', name: 'Beanstalk', type: 'wordmarks' },
-      { file: 'asset-9', name: 'Glance Works', type: 'marks' },
-      { file: 'wild-minds-d00a-00a', name: 'Wild Minds', type: 'marks' },
-      { file: 'new-logos-03', name: 'Game Engine', type: 'marks' },
-      { file: 'new-logos-05', name: 'New Noble 76', type: 'marks' },
-      { file: 'new-logos-06', name: 'Ted Architec', type: 'marks' },
-      { file: 'new-logos-10', name: 'Tactical Mind', type: 'marks' }
+      { file: 'asset-1-2', w: 25, name: 'Nimble Town', type: 'marks' },
+      { file: 'asset-1', w: 69, name: 'ReAbility', type: 'wordmarks' },
+      { file: 'asset-11', w: 58, name: 'Shockwave', type: 'wordmarks' },
+      { file: 'asset-1c', w: 51, name: 'Mighty Butterfly', type: 'wordmarks' },
+      { file: 'asset-2', w: 78, name: 'Uniquee', type: 'wordmarks' },
+      { file: 'asset-2c', w: 78, name: 'Beasture', type: 'wordmarks' },
+      { file: 'asset-3', w: 57, name: 'Argaman', type: 'wordmarks' },
+      { file: 'asset-3c', w: 57, name: "O'Bako", type: 'monograms' },
+      { file: 'asset-4', w: 61, name: 'Foliage', type: 'wordmarks' },
+      { file: 'asset-4c', w: 78, name: 'Teqevo', type: 'wordmarks' },
+      { file: 'asset-5', w: 69, name: 'Monda', type: 'wordmarks' },
+      { file: 'asset-5c', w: 52, name: 'Hey', type: 'monograms' },
+      { file: 'asset-5cc', w: 78, name: 'Alkaa', type: 'wordmarks' },
+      { file: 'asset-6', w: 76, name: 'Modavero Designs', type: 'wordmarks' },
+      { file: 'asset-6c', w: 50, name: 'Bigger Pepper', type: 'wordmarks' },
+      { file: 'asset-6cc', w: 59, name: 'Bots Journey', type: 'wordmarks' },
+      { file: 'asset-7', w: 74, name: 'Creativ Mountain', type: 'wordmarks' },
+      { file: 'asset-8', w: 78, name: 'Beanstalk', type: 'wordmarks' },
+      { file: 'asset-9', w: 56, name: 'Glance Works', type: 'marks' },
+      { file: 'wild-minds-d00a-00a', w: 39, name: 'Wild Minds', type: 'marks' },
+      { file: 'new-logos-03', w: 43, name: 'Game Engine', type: 'marks' },
+      { file: 'new-logos-05', w: 43, name: 'New Noble 76', type: 'marks' },
+      { file: 'new-logos-06', w: 43, name: 'Ted Architec', type: 'marks' },
+      { file: 'new-logos-10', w: 43, name: 'Tactical Mind', type: 'marks' }
     ];
 
     /* -------------------------------------------------------------------------
@@ -795,7 +801,7 @@
           <span>${s.type.slice(0, -1)}</span>
         </div>
         <div class="flex items-center justify-center flex-1 min-h-0 py-3">
-          <img src="assets/logos/${s.file}.png" alt="${s.name} logo" class="max-h-16 max-w-full w-auto object-contain" loading="lazy" decoding="async" />
+          <img src="assets/logos/${s.file}.png" alt="${s.name} logo" style="width:${s.w}%" class="h-auto object-contain" loading="lazy" decoding="async" />
         </div>
         <div class="font-mono text-[10px] uppercase tracking-[0.1em] specimen-meta text-muted truncate">${s.name}</div>
       </div>
